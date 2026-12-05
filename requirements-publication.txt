@@ -1,0 +1,5 @@
+# Optional figure and report build dependencies. The frozen engine is stdlib-only.
+matplotlib==3.10.0
+numpy==2.2.5
+reportlab==4.4.9
+pypdf==6.10.0

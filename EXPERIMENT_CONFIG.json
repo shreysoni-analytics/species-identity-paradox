@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "metadata_path": "MITOCHONDRIAL_METADATA.csv",
+  "alignment_path": ".audit-inputs/cpg_mito_alignment",
+  "audit_sha256": {
+    "DATA_AUDIT.md": "9d1f06b3132711703435023331e5cc3236d7db630857e1f668d7d2ed54902f68",
+    "LITERATURE_REVIEW.md": "42960f48c1f866a27e652d92482c31a3c2f2de3ea0cd9add723472c0f81e435a",
+    "SOURCE_MANIFEST.md": "d3ab5c3d07de30e150a9960693cb89eae9066fe3f0663ed7f769848209d7f6a8",
+    "PHASE2_DECISION.md": "f7bbc666dfee03cf3081511ba08c03b4c0276f7aa150f67d55d99f630b9babd8",
+    "SPECIMEN_METADATA.csv": "ac660351f1dd4e44daa5c3f7c5ec9dd6cd5c28de678e5990bf31215db7e75434",
+    "MITOCHONDRIAL_METADATA.csv": "b5e56a1497fada141ff6f98512d037c98e4de681772a628f5af334755e05daf8"
+  },
+  "alignment_sha256": "e7e49192ee42e012fdf3be0a3bea4be2f065a49bcaaf84583b4af685fd470d8f",
+  "reference_accession": "NC_007596.2",
+  "reference_length": 16770,
+  "alignment_length": 17151,
+  "reference_intervals_inclusive": [[1, 15421]],
+  "minimum_whole_alignment_call_fraction": 0.9,
+  "age_boundaries_cal_bp": [12000, 20000, 35000, 50000],
+  "geographic_region_code": "RU",
+  "longitude_boundaries_degrees": [120, 150],
+  "discovery_ids": ["10235", "10236", "10244", "10247", "10261", "10264", "10643", "10659", "10703", "10717", "10719", "11028", "GM13", "GM15", "GM18", "GM19", "GM2", "GM3", "GM4", "GM8", "Gilbert2007-GM26", "L082", "L158", "L164", "L200s", "L286", "Oimyakon", "Rogaev", "SEP62", "SP1021", "SP1022", "SP1349", "SP1419", "SP1421", "SP2014", "SP2308", "SP2411", "SP2415"],
+  "holdout_blocks": {
+    "Alaska": ["SEP68", "SEP69"],
+    "Big Bone Lick": ["SEP53", "SSED28", "SSEP25"],
+    "Illinois": ["SEP06", "SVEP05"],
+    "New York": ["EID27"],
+    "Yukon": ["EID05", "SEP63", "SEP66"]
+  },
+  "pilot_folds": {
+    "bykovsky": {"Bykovsky Peninsula": ["10236", "10244", "10247", "10261", "10264", "GM13", "SP1021", "SP1022", "SP1421"]},
+    "pineyveem_lyakhovsky": {
+      "Pineyveem River": ["L158", "L164"],
+      "Bolshoy Lyakhovsky Island": ["10659", "10703", "10717", "11028"]
+    }
+  },
+  "candidate_sample_sizes": [2, 3, 5, 8, 10, 15],
+  "expected_retained_sizes": [2, 3, 5],
+  "primary_sample_size": 5,
+  "master_seed": 20261204,
+  "draws_per_stochastic_strategy": 999,
+  "pilot_draws_per_stochastic_strategy": 90,
+  "geography_weight": 0.5,
+  "sensitivity_geography_weights": [0.25, 0.75],
+  "earth_radius_km": 6371.0088,
+  "minimum_overlap_bases": 12000,
+  "minimum_overlap_fraction": 0.9,
+  "strict_overlap_fraction": 0.95
+}

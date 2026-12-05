@@ -1,0 +1,4971 @@
+{
+  "alignment_sha256": "e7e49192ee42e012fdf3be0a3bea4be2f065a49bcaaf84583b4af685fd470d8f",
+  "config_sha256": "e06c0ea233a4c72574e61dbef332955e29b1c9a3be34bd63961786a385d47d37",
+  "derived_analysis": {
+    "audit": {
+      "distinct_fully_called_holdout_haplotypes": 6,
+      "holdout_missing_core_positions": {
+        "EID05": 56,
+        "EID27": 0,
+        "SEP06": 373,
+        "SEP53": 0,
+        "SEP63": 0,
+        "SEP66": 0,
+        "SEP68": 0,
+        "SEP69": 0,
+        "SSED28": 433,
+        "SSEP25": 657,
+        "SVEP05": 163
+      },
+      "independent_summary_reconciliation": "passed",
+      "scored_specimen_records": 55220,
+      "selection_records": 5020
+    },
+    "exploratory_associations": {
+      "2": {
+        "pooled_equal_arm": {
+          "metadata_pairwise_mean": {
+            "distinct_scored_rows": 1203,
+            "predictor_increment": 0.1,
+            "slope_per_predictor_increment": -0.10344570076859733,
+            "weighted_pearson_r": -0.24066375065707418
+          },
+          "within_discovery_mean_per_1000": {
+            "distinct_scored_rows": 1203,
+            "predictor_increment": 1.0,
+            "slope_per_predictor_increment": 0.8040744316121028,
+            "weighted_pearson_r": 0.9791823687964927
+          }
+        }
+      },
+      "3": {
+        "pooled_equal_arm": {
+          "metadata_pairwise_mean": {
+            "distinct_scored_rows": 1801,
+            "predictor_increment": 0.1,
+            "slope_per_predictor_increment": -0.11915109599646144,
+            "weighted_pearson_r": -0.41605913665002514
+          },
+          "within_discovery_mean_per_1000": {
+            "distinct_scored_rows": 1801,
+            "predictor_increment": 1.0,
+            "slope_per_predictor_increment": 0.6705701128600656,
+            "weighted_pearson_r": 0.9270366624274056
+          }
+        }
+      },
+      "5": {
+        "by_strategy": {
+          "chronological": {
+            "metadata_pairwise_mean": {
+              "distinct_scored_rows": 622,
+              "predictor_increment": 0.1,
+              "slope_per_predictor_increment": -0.26422078823649425,
+              "weighted_pearson_r": -0.6055764057063232
+            },
+            "within_discovery_mean_per_1000": {
+              "distinct_scored_rows": 622,
+              "predictor_increment": 1.0,
+              "slope_per_predictor_increment": 0.370655284164243,
+              "weighted_pearson_r": 0.8827853219954079
+            }
+          },
+          "geographic": {
+            "metadata_pairwise_mean": {
+              "distinct_scored_rows": 355,
+              "predictor_increment": 0.1,
+              "slope_per_predictor_increment": -0.08466996058227692,
+              "weighted_pearson_r": -0.38822178497448306
+            },
+            "within_discovery_mean_per_1000": {
+              "distinct_scored_rows": 355,
+              "predictor_increment": 1.0,
+              "slope_per_predictor_increment": 0.20394091785803936,
+              "weighted_pearson_r": 0.6802766041012932
+            }
+          },
+          "metadata_maximin": {
+            "metadata_pairwise_mean": {
+              "distinct_scored_rows": 1,
+              "predictor_increment": 0.1,
+              "slope_per_predictor_increment": null,
+              "weighted_pearson_r": null
+            },
+            "within_discovery_mean_per_1000": {
+              "distinct_scored_rows": 1,
+              "predictor_increment": 1.0,
+              "slope_per_predictor_increment": null,
+              "weighted_pearson_r": null
+            }
+          },
+          "random": {
+            "metadata_pairwise_mean": {
+              "distinct_scored_rows": 998,
+              "predictor_increment": 0.1,
+              "slope_per_predictor_increment": -0.14419437012446207,
+              "weighted_pearson_r": -0.5661299355922566
+            },
+            "within_discovery_mean_per_1000": {
+              "distinct_scored_rows": 998,
+              "predictor_increment": 1.0,
+              "slope_per_predictor_increment": 0.31493484233841446,
+              "weighted_pearson_r": 0.7430216641771468
+            }
+          }
+        },
+        "pooled_equal_arm": {
+          "metadata_pairwise_mean": {
+            "distinct_scored_rows": 1976,
+            "predictor_increment": 0.1,
+            "slope_per_predictor_increment": -0.15343988237965622,
+            "weighted_pearson_r": -0.8075561068117085
+          },
+          "within_discovery_mean_per_1000": {
+            "distinct_scored_rows": 1976,
+            "predictor_increment": 1.0,
+            "slope_per_predictor_increment": 0.4360208025719299,
+            "weighted_pearson_r": 0.8055681622717668
+          }
+        }
+      }
+    },
+    "paired_contrasts": {
+      "2": {
+        "chronological_minus_random": {
+          "block_per_1000": {
+            "Alaska": 0.28312051772462365,
+            "Big Bone Lick": 0.22884086733494188,
+            "Illinois": 0.23064192894314273,
+            "New York": 0.22763872637824445,
+            "Yukon": 0.1982571948128573
+          },
+          "equal_block_per_1000": 0.23369984703876198,
+          "leave_one_block_out_per_1000": {
+            "Alaska": 0.21891297452310304,
+            "Big Bone Lick": 0.23124190051904364,
+            "Illinois": 0.2305748831412099,
+            "New York": 0.23088190797789304,
+            "Yukon": 0.24271077771482535
+          },
+          "per_specimen_per_1000": {
+            "EID05": 0.22304339977629173,
+            "EID27": 0.22763872637824445,
+            "SEP06": 0.22404164199159204,
+            "SEP53": 0.2281854162288388,
+            "SEP63": 0.2252925029073607,
+            "SEP66": 0.1464356817549195,
+            "SEP68": 0.337736845428362,
+            "SEP69": 0.2285041900208853,
+            "SSED28": 0.238424872507359,
+            "SSEP25": 0.2199123132686278,
+            "SVEP05": 0.2372422158946934
+          },
+          "specimen_weighted_per_1000": 0.2305870732870159,
+          "wins_ties_losses": [
+            0,
+            0,
+            11
+          ]
+        },
+        "geographic_minus_random": {
+          "block_per_1000": {
+            "Alaska": -0.09587573254805926,
+            "Big Bone Lick": -0.06944793952028376,
+            "Illinois": -0.07618719018842945,
+            "New York": -0.07290295915083789,
+            "Yukon": 0.2406019085191954
+          },
+          "equal_block_per_1000": -0.01476238257768299,
+          "leave_one_block_out_per_1000": {
+            "Alaska": 0.0320205074965598,
+            "Big Bone Lick": 0.03809711511672137,
+            "Illinois": 0.02764527586108651,
+            "New York": 0.016933606152375758,
+            "Yukon": -0.07817157789808332
+          },
+          "per_specimen_per_1000": {
+            "EID05": -0.07755585478871296,
+            "EID27": -0.07290295915083789,
+            "SEP06": -0.07672692428834793,
+            "SEP53": -0.07605627300024587,
+            "SEP63": -0.07725270883165702,
+            "SEP66": 0.8766142891779563,
+            "SEP68": -0.11398873877651505,
+            "SEP69": -0.07776272631960346,
+            "SSED28": -0.07755470787370466,
+            "SSEP25": -0.05473283768690074,
+            "SVEP05": -0.07564745608851098
+          },
+          "specimen_weighted_per_1000": 0.008766645670265426,
+          "wins_ties_losses": [
+            10,
+            0,
+            1
+          ]
+        },
+        "metadata_maximin_minus_chronological": {
+          "block_per_1000": {
+            "Alaska": -0.46463343268405843,
+            "Big Bone Lick": -0.5496384500047516,
+            "Illinois": -0.5435181089754075,
+            "New York": -0.5337612735873796,
+            "Yukon": -1.882720000870222
+          },
+          "equal_block_per_1000": -0.7948542532243639,
+          "leave_one_block_out_per_1000": {
+            "Alaska": -0.9908747604625684,
+            "Big Bone Lick": -1.0247780449396222,
+            "Illinois": -0.9733448323978242,
+            "New York": -0.9313378435943853,
+            "Yukon": -0.5248724633650708
+          },
+          "per_specimen_per_1000": {
+            "EID05": -0.6326105357569851,
+            "EID27": -0.5337612735873796,
+            "SEP06": -0.47858171020789086,
+            "SEP53": -0.5421161206519027,
+            "SEP63": -0.6360229645716089,
+            "SEP66": -4.379526502282072,
+            "SEP68": -0.289283486278908,
+            "SEP69": -0.6399833790892089,
+            "SSED28": -0.6061500555352164,
+            "SSEP25": -0.5006491738271359,
+            "SVEP05": -0.6084545077429242
+          },
+          "specimen_weighted_per_1000": -0.8951945190482938,
+          "wins_ties_losses": [
+            11,
+            0,
+            0
+          ]
+        },
+        "metadata_maximin_minus_geographic": {
+          "block_per_1000": {
+            "Alaska": -0.08563718241137552,
+            "Big Bone Lick": -0.25134964314952607,
+            "Illinois": -0.23668898984383535,
+            "New York": -0.23321958805829723,
+            "Yukon": -1.9250647145765603
+          },
+          "equal_block_per_1000": -0.5463920236079189,
+          "leave_one_block_out_per_1000": {
+            "Alaska": -0.8039822934360252,
+            "Big Bone Lick": -0.8316332595372999,
+            "Illinois": -0.7704152251177008,
+            "New York": -0.717389541768868,
+            "Yukon": -0.20399010775216214
+          },
+          "per_specimen_per_1000": {
+            "EID05": -0.3320112811919804,
+            "EID27": -0.23321958805829723,
+            "SEP06": -0.1778131439279509,
+            "SEP53": -0.23787443142281806,
+            "SEP63": -0.3334777528325912,
+            "SEP66": -5.109705109705109,
+            "SEP68": 0.1624420979259691,
+            "SEP69": -0.33371646274872013,
+            "SSED28": -0.29017047515415273,
+            "SSEP25": -0.22600402287160737,
+            "SVEP05": -0.2955648357597198
+          },
+          "specimen_weighted_per_1000": -0.6733740914315434,
+          "wins_ties_losses": [
+            10,
+            0,
+            1
+          ]
+        },
+        "metadata_maximin_minus_random": {
+          "block_per_1000": {
+            "Alaska": -0.18151291495943478,
+            "Big Bone Lick": -0.3207975826698098,
+            "Illinois": -0.3128761800322648,
+            "New York": -0.3061225472091351,
+            "Yukon": -1.6844628060573648
+          },
+          "equal_block_per_1000": -0.5611544061856019,
+          "leave_one_block_out_per_1000": {
+            "Alaska": -0.7719617859394654,
+            "Big Bone Lick": -0.7935361444205786,
+            "Illinois": -0.7427699492566142,
+            "New York": -0.7004559356164923,
+            "Yukon": -0.28216168565024546
+          },
+          "per_specimen_per_1000": {
+            "EID05": -0.4095671359806934,
+            "EID27": -0.3061225472091351,
+            "SEP06": -0.2545400682162988,
+            "SEP53": -0.3139307044230639,
+            "SEP63": -0.4107304616642482,
+            "SEP66": -4.233090820527153,
+            "SEP68": 0.048453359149454034,
+            "SEP69": -0.4114791890683236,
+            "SSED28": -0.3677251830278574,
+            "SSEP25": -0.2807368605585081,
+            "SVEP05": -0.3712122918482308
+          },
+          "specimen_weighted_per_1000": -0.664607445761278,
+          "wins_ties_losses": [
+            10,
+            0,
+            1
+          ]
+        }
+      },
+      "3": {
+        "chronological_minus_random": {
+          "block_per_1000": {
+            "Alaska": 0.13460458230741756,
+            "Big Bone Lick": 0.09592009380811861,
+            "Illinois": 0.08918564403102036,
+            "New York": 0.0909037565929065,
+            "Yukon": 0.19463616646234705
+          },
+          "equal_block_per_1000": 0.12105004864036202,
+          "leave_one_block_out_per_1000": {
+            "Alaska": 0.12677153616292713,
+            "Big Bone Lick": 0.14029908858210294,
+            "Illinois": 0.13686463355768208,
+            "New York": 0.13192492334882727,
+            "Yukon": 0.10328056133676727
+          },
+          "per_specimen_per_1000": {
+            "EID05": 0.0889450523219315,
+            "EID27": 0.0909037565929065,
+            "SEP06": 0.07894696893613817,
+            "SEP53": 0.09207042442624136,
+            "SEP63": 0.09689995027238485,
+            "SEP66": 0.3980634967927248,
+            "SEP68": 0.17120852897979022,
+            "SEP69": 0.09800063563504491,
+            "SSED28": 0.10105368025467598,
+            "SSEP25": 0.0946361767434385,
+            "SVEP05": 0.09942431912590255
+          },
+          "specimen_weighted_per_1000": 0.1281957263710163,
+          "wins_ties_losses": [
+            0,
+            0,
+            11
+          ]
+        },
+        "geographic_minus_random": {
+          "block_per_1000": {
+            "Alaska": 0.07342856805222397,
+            "Big Bone Lick": 0.07122433697882406,
+            "Illinois": 0.06607035033498665,
+            "New York": 0.0675237234377013,
+            "Yukon": 0.48131359857010797
+          },
+          "equal_block_per_1000": 0.1519121154747688,
+          "leave_one_block_out_per_1000": {
+            "Alaska": 0.20636424786160784,
+            "Big Bone Lick": 0.2238077944903058,
+            "Illinois": 0.20799940735432726,
+            "New York": 0.19366116434212172,
+            "Yukon": 0.07002432139357434
+          },
+          "per_specimen_per_1000": {
+            "EID05": 0.06041683154119859,
+            "EID27": 0.0675237234377013,
+            "SEP06": 0.06704058228118281,
+            "SEP53": 0.06285705210436365,
+            "SEP63": 0.0565495189151104,
+            "SEP66": 1.3269744452540149,
+            "SEP68": 0.0908344994366499,
+            "SEP69": 0.056022636667798054,
+            "SSED28": 0.06622620488623987,
+            "SSEP25": 0.08458975394586865,
+            "SVEP05": 0.06510011838879048
+          },
+          "specimen_weighted_per_1000": 0.1821941242599017,
+          "wins_ties_losses": [
+            0,
+            0,
+            11
+          ]
+        },
+        "metadata_maximin_minus_chronological": {
+          "block_per_1000": {
+            "Alaska": -0.05959913095788005,
+            "Big Bone Lick": -0.21191498850571996,
+            "Illinois": -0.19112929489447605,
+            "New York": -0.18935546794784397,
+            "Yukon": -1.5170396560214339
+          },
+          "equal_block_per_1000": -0.4338077076654708,
+          "leave_one_block_out_per_1000": {
+            "Alaska": -0.6398308879242508,
+            "Big Bone Lick": -0.6552414109646072,
+            "Illinois": -0.6106019626050073,
+            "New York": -0.5688320785286173,
+            "Yukon": -0.1658196606462145
+          },
+          "per_specimen_per_1000": {
+            "EID05": -0.2886463771459624,
+            "EID27": -0.18935546794784397,
+            "SEP06": -0.12463709663152667,
+            "SEP53": -0.20188773854463005,
+            "SEP63": -0.300125959950007,
+            "SEP66": -3.962346630968332,
+            "SEP68": 0.1825552656442193,
+            "SEP69": -0.3017535275599794,
+            "SSED28": -0.25790258574340674,
+            "SSEP25": -0.17595464122912308,
+            "SVEP05": -0.25762149315742544
+          },
+          "specimen_weighted_per_1000": -0.5343342048394562,
+          "wins_ties_losses": [
+            10,
+            0,
+            1
+          ]
+        },
+        "metadata_maximin_minus_geographic": {
+          "block_per_1000": {
+            "Alaska": 0.001576883297313536,
+            "Big Bone Lick": -0.1872192316764254,
+            "Illinois": -0.16801400119844234,
+            "New York": -0.16597543479263877,
+            "Yukon": -1.8037170881291946
+          },
+          "equal_block_per_1000": -0.4646697744998775,
+          "leave_one_block_out_per_1000": {
+            "Alaska": -0.7194235996229315,
+            "Big Bone Lick": -0.7387501168728101,
+            "Illinois": -0.6817367364016524,
+            "New York": -0.6305683195219117,
+            "Yukon": -0.13256342070302157
+          },
+          "per_specimen_per_1000": {
+            "EID05": -0.2601181563652295,
+            "EID27": -0.16597543479263877,
+            "SEP06": -0.11273070997657131,
+            "SEP53": -0.17267436622275234,
+            "SEP63": -0.25977552859273256,
+            "SEP66": -4.891257579429622,
+            "SEP68": 0.26292929518735964,
+            "SEP69": -0.25977552859273256,
+            "SSED28": -0.22307511037497063,
+            "SSEP25": -0.16590821843155323,
+            "SVEP05": -0.22329729242031338
+          },
+          "specimen_weighted_per_1000": -0.5883326027283414,
+          "wins_ties_losses": [
+            10,
+            0,
+            1
+          ]
+        },
+        "metadata_maximin_minus_random": {
+          "block_per_1000": {
+            "Alaska": 0.07500545134953751,
+            "Big Bone Lick": -0.11599489469760134,
+            "Illinois": -0.10194365086345569,
+            "New York": -0.09845171135493747,
+            "Yukon": -1.3224034895590868
+          },
+          "equal_block_per_1000": -0.31275765902510877,
+          "leave_one_block_out_per_1000": {
+            "Alaska": -0.5130593517613237,
+            "Big Bone Lick": -0.5149423223825043,
+            "Illinois": -0.47373732904732513,
+            "New York": -0.43690715517979006,
+            "Yukon": -0.06253909930944723
+          },
+          "per_specimen_per_1000": {
+            "EID05": -0.1997013248240309,
+            "EID27": -0.09845171135493747,
+            "SEP06": -0.045690127695388494,
+            "SEP53": -0.10981731411838869,
+            "SEP63": -0.20322600967762217,
+            "SEP66": -3.564283134175607,
+            "SEP68": 0.35376379462400953,
+            "SEP69": -0.2037528919249345,
+            "SSED28": -0.15684890548873076,
+            "SSEP25": -0.08131846448568458,
+            "SVEP05": -0.1581971740315229
+          },
+          "specimen_weighted_per_1000": -0.4061384784684398,
+          "wins_ties_losses": [
+            10,
+            0,
+            1
+          ]
+        }
+      },
+      "5": {
+        "chronological_minus_random": {
+          "block_per_1000": {
+            "Alaska": 0.02663981158604778,
+            "Big Bone Lick": 0.0025318191048396463,
+            "Illinois": -0.007625012442559864,
+            "New York": -0.0034086055591426856,
+            "Yukon": 0.19259088593614906
+          },
+          "equal_block_per_1000": 0.04214577972506679,
+          "leave_one_block_out_per_1000": {
+            "Alaska": 0.06296772051985597,
+            "Big Bone Lick": 0.07654920631703505,
+            "Illinois": 0.07058212585954655,
+            "New York": 0.0623397713409942,
+            "Yukon": 0.00527705625529401
+          },
+          "per_specimen_per_1000": {
+            "EID05": 0.0020516519799160804,
+            "EID27": -0.0034086055591426856,
+            "SEP06": -0.021019671336861556,
+            "SEP53": -0.00250537884946489,
+            "SEP63": 0.012021517397861281,
+            "SEP66": 0.5636994884306699,
+            "SEP68": 0.04140864355918117,
+            "SEP69": 0.01187097961291439,
+            "SSED28": 0.007680172455549528,
+            "SSEP25": 0.002420663708434301,
+            "SVEP05": 0.005769646451741828
+          },
+          "specimen_weighted_per_1000": 0.05636264616825448,
+          "wins_ties_losses": [
+            3,
+            0,
+            8
+          ]
+        },
+        "geographic_minus_random": {
+          "block_per_1000": {
+            "Alaska": 0.12733883701625615,
+            "Big Bone Lick": 0.12397401016760945,
+            "Illinois": 0.12168105773714832,
+            "New York": 0.12358076874205892,
+            "Yukon": 0.6145415184125561
+          },
+          "equal_block_per_1000": 0.22222323841512578,
+          "leave_one_block_out_per_1000": {
+            "Alaska": 0.2869432744396503,
+            "Big Bone Lick": 0.308155639185817,
+            "Illinois": 0.2882005587238965,
+            "New York": 0.27135863752473055,
+            "Yukon": 0.12419282359396203
+          },
+          "per_specimen_per_1000": {
+            "EID05": 0.10447227845098439,
+            "EID27": 0.12358076874205892,
+            "SEP06": 0.13364085776278278,
+            "SEP53": 0.11372054382807129,
+            "SEP63": 0.10252698424741435,
+            "SEP66": 1.6366252925392697,
+            "SEP68": 0.15230122757004483,
+            "SEP69": 0.10237644646246746,
+            "SSED28": 0.11335756711164757,
+            "SSEP25": 0.1448439195631095,
+            "SVEP05": 0.10972125771151386
+          },
+          "specimen_weighted_per_1000": 0.25792428581721494,
+          "wins_ties_losses": [
+            0,
+            0,
+            11
+          ]
+        },
+        "metadata_maximin_minus_chronological": {
+          "block_per_1000": {
+            "Alaska": -0.15008079524208506,
+            "Big Bone Lick": -0.01651881342414911,
+            "Illinois": 0.00819490691733571,
+            "New York": 0.01266667933334542,
+            "Yukon": -1.4510912866086365
+          },
+          "equal_block_per_1000": -0.31936586180483795,
+          "leave_one_block_out_per_1000": {
+            "Alaska": -0.4859748674367045,
+            "Big Bone Lick": -0.5780473696427579,
+            "Illinois": -0.5211472456943534,
+            "New York": -0.46866020767478556,
+            "Yukon": -0.040082692198575076
+          },
+          "per_specimen_per_1000": {
+            "EID05": -0.09464594528401804,
+            "EID27": 0.01266667933334542,
+            "SEP06": 0.07801616961449875,
+            "SEP53": -0.007806459419361644,
+            "SEP63": -0.10618290188182655,
+            "SEP66": -4.152445012660065,
+            "SEP68": -0.19397868860234446,
+            "SEP69": -0.10618290188182566,
+            "SSED28": -0.06260841019118635,
+            "SSEP25": 0.02085842933810067,
+            "SVEP05": -0.061626355779827335
+          },
+          "specimen_weighted_per_1000": -0.42490321794677366,
+          "wins_ties_losses": [
+            8,
+            0,
+            3
+          ]
+        },
+        "metadata_maximin_minus_geographic": {
+          "block_per_1000": {
+            "Alaska": -0.25077982067229343,
+            "Big Bone Lick": -0.13796100448691892,
+            "Illinois": -0.12111116326237248,
+            "New York": -0.11432269496785619,
+            "Yukon": -1.8730419190850436
+          },
+          "equal_block_per_1000": -0.49944332049489687,
+          "leave_one_block_out_per_1000": {
+            "Alaska": -0.7099504213564987,
+            "Big Bone Lick": -0.8096538025115398,
+            "Illinois": -0.7387656785587035,
+            "New York": -0.677679073858522,
+            "Yukon": -0.1589984595372431
+          },
+          "per_specimen_per_1000": {
+            "EID05": -0.19706657175508635,
+            "EID27": -0.11432269496785619,
+            "SEP06": -0.07664435948514559,
+            "SEP53": -0.12403238209689782,
+            "SEP63": -0.19668836873137963,
+            "SEP66": -5.225370816768665,
+            "SEP68": -0.3048712726132081,
+            "SEP69": -0.19668836873137874,
+            "SSED28": -0.1682858048472844,
+            "SSEP25": -0.12156482651657452,
+            "SVEP05": -0.16557796703959937
+          },
+          "specimen_weighted_per_1000": -0.6264648575957342,
+          "wins_ties_losses": [
+            11,
+            0,
+            0
+          ]
+        },
+        "metadata_maximin_minus_random": {
+          "block_per_1000": {
+            "Alaska": -0.12344098365603728,
+            "Big Bone Lick": -0.013986994319309462,
+            "Illinois": 0.000569894474775845,
+            "New York": 0.009258073774202735,
+            "Yukon": -1.2585004006724876
+          },
+          "equal_block_per_1000": -0.2772200820797711,
+          "leave_one_block_out_per_1000": {
+            "Alaska": -0.4230071469168485,
+            "Big Bone Lick": -0.5014981633257228,
+            "Illinois": -0.45056511983480696,
+            "New York": -0.40632043633379133,
+            "Yukon": -0.034805635943281066
+          },
+          "per_specimen_per_1000": {
+            "EID05": -0.09259429330410196,
+            "EID27": 0.009258073774202735,
+            "SEP06": 0.0569964982776372,
+            "SEP53": -0.010311838268826534,
+            "SEP63": -0.09416138448396527,
+            "SEP66": -3.5887455242293953,
+            "SEP68": -0.1525700450431633,
+            "SEP69": -0.09431192226891127,
+            "SSED28": -0.05492823773563682,
+            "SSEP25": 0.02327909304653497,
+            "SVEP05": -0.05585670932808551
+          },
+          "specimen_weighted_per_1000": -0.36854057177851923,
+          "wins_ties_losses": [
+            8,
+            0,
+            3
+          ]
+        }
+      }
+    },
+    "summaries": [
+      {
+        "analysis": "primary",
+        "delta_vs_random_per_1000": 0.0,
+        "distinct_exact_eligible": 6.000000000000001,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.000000000000001,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.0,
+        "mean_nearest_mean_per_1000": 4.954076607015928,
+        "mean_nearest_p00_per_1000": 4.089614269936213,
+        "mean_nearest_p05_per_1000": 4.372881283291045,
+        "mean_nearest_p100_per_1000": 12.484247004991676,
+        "mean_nearest_p25_per_1000": 4.692725792840267,
+        "mean_nearest_p50_per_1000": 4.8024119200581135,
+        "mean_nearest_p75_per_1000": 4.995833918716858,
+        "mean_nearest_p95_per_1000": 5.199475139011713,
+        "mean_nearest_spread_sd_per_1000": 1.023971849042493,
+        "median_nearest_mean_per_1000": 4.637677799295611,
+        "median_nearest_p00_per_1000": 4.153137506607264,
+        "median_nearest_p05_per_1000": 4.153137506607264,
+        "median_nearest_p100_per_1000": 12.789281364190012,
+        "median_nearest_p25_per_1000": 4.30416068866571,
+        "median_nearest_p50_per_1000": 4.455183870724156,
+        "median_nearest_p75_per_1000": 4.606207052782602,
+        "median_nearest_p95_per_1000": 4.908253416899494,
+        "median_nearest_spread_sd_per_1000": 1.1228643564660503,
+        "relative_vs_random_percent": 0.0,
+        "sample_size": 2,
+        "strategy": "random",
+        "unique_stratum_subsets": 703,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 2.7112601502736435,
+        "within_discovery_mean_nearest_p00_per_1000": 1.4959573533427524,
+        "within_discovery_mean_nearest_p05_per_1000": 1.75715625630736,
+        "within_discovery_mean_nearest_p100_per_1000": 11.878613746185902,
+        "within_discovery_mean_nearest_p25_per_1000": 2.4240049706942743,
+        "within_discovery_mean_nearest_p50_per_1000": 2.6614585188439177,
+        "within_discovery_mean_nearest_p75_per_1000": 2.807888206869531,
+        "within_discovery_mean_nearest_p95_per_1000": 3.0413841958833467,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 1.2813776337659961,
+        "worst_nearest_mean_per_1000": 11.352846666938348,
+        "worst_nearest_p00_per_1000": 6.24107075719979,
+        "worst_nearest_p05_per_1000": 6.466651627941951,
+        "worst_nearest_p100_per_1000": 13.986013986013987,
+        "worst_nearest_p25_per_1000": 11.203849913527334,
+        "worst_nearest_p50_per_1000": 12.256560643657417,
+        "worst_nearest_p75_per_1000": 12.48214151439958,
+        "worst_nearest_p95_per_1000": 12.70772238514174,
+        "worst_nearest_spread_sd_per_1000": 2.0355288775275118
+      },
+      {
+        "analysis": "primary",
+        "delta_vs_random_per_1000": 0.008766645670264979,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.0,
+        "mean_nearest_mean_per_1000": 4.962843252686193,
+        "mean_nearest_p00_per_1000": 4.527104443496768,
+        "mean_nearest_p05_per_1000": 4.643440747220853,
+        "mean_nearest_p100_per_1000": 12.484247004991676,
+        "mean_nearest_p25_per_1000": 4.8235019830104555,
+        "mean_nearest_p50_per_1000": 4.988800877489171,
+        "mean_nearest_p75_per_1000": 5.086180713775737,
+        "mean_nearest_p95_per_1000": 5.217070632914527,
+        "mean_nearest_spread_sd_per_1000": 0.3468713214292929,
+        "median_nearest_mean_per_1000": 4.560660378828467,
+        "median_nearest_p00_per_1000": 4.153137506607264,
+        "median_nearest_p05_per_1000": 4.228649097636487,
+        "median_nearest_p100_per_1000": 12.534924110851016,
+        "median_nearest_p25_per_1000": 4.379672279694933,
+        "median_nearest_p50_per_1000": 4.606207052782602,
+        "median_nearest_p75_per_1000": 4.681718643811825,
+        "median_nearest_p95_per_1000": 4.832741825870271,
+        "median_nearest_spread_sd_per_1000": 0.3775195219947492,
+        "relative_vs_random_percent": 0.17695821776049225,
+        "sample_size": 2,
+        "strategy": "geographic",
+        "unique_stratum_subsets": 241,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 2.7235325197973754,
+        "within_discovery_mean_nearest_p00_per_1000": 1.6404082618004519,
+        "within_discovery_mean_nearest_p05_per_1000": 1.9490978743949883,
+        "within_discovery_mean_nearest_p100_per_1000": 11.878613746185902,
+        "within_discovery_mean_nearest_p25_per_1000": 2.633755604893126,
+        "within_discovery_mean_nearest_p50_per_1000": 2.772270174647085,
+        "within_discovery_mean_nearest_p75_per_1000": 2.867251593906942,
+        "within_discovery_mean_nearest_p95_per_1000": 3.18781388390896,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.4921390992891244,
+        "worst_nearest_mean_per_1000": 12.106889526244364,
+        "worst_nearest_p00_per_1000": 9.474396571170765,
+        "worst_nearest_p05_per_1000": 9.474396571170765,
+        "worst_nearest_p100_per_1000": 13.685239491691105,
+        "worst_nearest_p25_per_1000": 12.256560643657417,
+        "worst_nearest_p50_per_1000": 12.40694789081886,
+        "worst_nearest_p75_per_1000": 12.63252876156102,
+        "worst_nearest_p95_per_1000": 12.70772238514174,
+        "worst_nearest_spread_sd_per_1000": 0.9289445075750271
+      },
+      {
+        "analysis": "primary",
+        "delta_vs_random_per_1000": 0.23058707328701533,
+        "distinct_exact_eligible": 6.000000000000001,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.000000000000001,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.0,
+        "mean_nearest_mean_per_1000": 5.184663680302943,
+        "mean_nearest_p00_per_1000": 4.089614269936213,
+        "mean_nearest_p05_per_1000": 4.3523739314053955,
+        "mean_nearest_p100_per_1000": 12.484247004991676,
+        "mean_nearest_p25_per_1000": 4.712369648096221,
+        "mean_nearest_p50_per_1000": 4.823556605175974,
+        "mean_nearest_p75_per_1000": 5.086180713775737,
+        "mean_nearest_p95_per_1000": 11.04338675019627,
+        "mean_nearest_spread_sd_per_1000": 1.5453238848078372,
+        "median_nearest_mean_per_1000": 4.860410743470707,
+        "median_nearest_p00_per_1000": 4.153137506607264,
+        "median_nearest_p05_per_1000": 4.153137506607264,
+        "median_nearest_p100_per_1000": 12.789281364190012,
+        "median_nearest_p25_per_1000": 4.30416068866571,
+        "median_nearest_p50_per_1000": 4.530695461753379,
+        "median_nearest_p75_per_1000": 4.681718643811825,
+        "median_nearest_p95_per_1000": 11.40225024541267,
+        "median_nearest_spread_sd_per_1000": 1.6883312334162228,
+        "relative_vs_random_percent": 4.654491473960243,
+        "sample_size": 2,
+        "strategy": "chronological",
+        "unique_stratum_subsets": 258,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.000000000000002,
+        "within_discovery_mean_nearest_mean_per_1000": 3.0130600360195032,
+        "within_discovery_mean_nearest_p00_per_1000": 1.4959573533427524,
+        "within_discovery_mean_nearest_p05_per_1000": 1.717580664949086,
+        "within_discovery_mean_nearest_p100_per_1000": 11.878613746185902,
+        "within_discovery_mean_nearest_p25_per_1000": 2.550646863040751,
+        "within_discovery_mean_nearest_p50_per_1000": 2.6970765510663646,
+        "within_discovery_mean_nearest_p75_per_1000": 2.871209153042769,
+        "within_discovery_mean_nearest_p95_per_1000": 10.062094102841131,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 1.879858142546119,
+        "worst_nearest_mean_per_1000": 11.650142277296673,
+        "worst_nearest_p00_per_1000": 6.24107075719979,
+        "worst_nearest_p05_per_1000": 6.466651627941951,
+        "worst_nearest_p100_per_1000": 13.986013986013987,
+        "worst_nearest_p25_per_1000": 12.181367020076697,
+        "worst_nearest_p50_per_1000": 12.256560643657417,
+        "worst_nearest_p75_per_1000": 12.5573351379803,
+        "worst_nearest_p95_per_1000": 12.782916008722461,
+        "worst_nearest_spread_sd_per_1000": 1.8839325180453605
+      },
+      {
+        "analysis": "primary",
+        "delta_vs_random_per_1000": -0.6646074457612788,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.0,
+        "mean_nearest_mean_per_1000": 4.289469161254649,
+        "mean_nearest_p00_per_1000": 4.289469161254649,
+        "mean_nearest_p05_per_1000": 4.289469161254649,
+        "mean_nearest_p100_per_1000": 4.289469161254649,
+        "mean_nearest_p25_per_1000": 4.289469161254649,
+        "mean_nearest_p50_per_1000": 4.289469161254649,
+        "mean_nearest_p75_per_1000": 4.289469161254649,
+        "mean_nearest_p95_per_1000": 4.289469161254649,
+        "mean_nearest_spread_sd_per_1000": 0.0,
+        "median_nearest_mean_per_1000": 4.228649097636487,
+        "median_nearest_p00_per_1000": 4.228649097636487,
+        "median_nearest_p05_per_1000": 4.228649097636487,
+        "median_nearest_p100_per_1000": 4.228649097636487,
+        "median_nearest_p25_per_1000": 4.228649097636487,
+        "median_nearest_p50_per_1000": 4.228649097636487,
+        "median_nearest_p75_per_1000": 4.228649097636487,
+        "median_nearest_p95_per_1000": 4.228649097636487,
+        "median_nearest_spread_sd_per_1000": 0.0,
+        "relative_vs_random_percent": -13.415364728516032,
+        "sample_size": 2,
+        "strategy": "metadata_maximin",
+        "unique_stratum_subsets": 1,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 2.0282490571115357,
+        "within_discovery_mean_nearest_p00_per_1000": 2.0282490571115357,
+        "within_discovery_mean_nearest_p05_per_1000": 2.0282490571115357,
+        "within_discovery_mean_nearest_p100_per_1000": 2.0282490571115357,
+        "within_discovery_mean_nearest_p25_per_1000": 2.0282490571115357,
+        "within_discovery_mean_nearest_p50_per_1000": 2.0282490571115357,
+        "within_discovery_mean_nearest_p75_per_1000": 2.0282490571115357,
+        "within_discovery_mean_nearest_p95_per_1000": 2.0282490571115357,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.0,
+        "worst_nearest_mean_per_1000": 6.993006993006993,
+        "worst_nearest_p00_per_1000": 6.993006993006993,
+        "worst_nearest_p05_per_1000": 6.993006993006993,
+        "worst_nearest_p100_per_1000": 6.993006993006993,
+        "worst_nearest_p25_per_1000": 6.993006993006993,
+        "worst_nearest_p50_per_1000": 6.993006993006993,
+        "worst_nearest_p75_per_1000": 6.993006993006993,
+        "worst_nearest_p95_per_1000": 6.993006993006993,
+        "worst_nearest_spread_sd_per_1000": 0.0
+      },
+      {
+        "analysis": "primary",
+        "delta_vs_random_per_1000": 0.0,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.014010418912888551,
+        "mean_nearest_mean_per_1000": 4.6956076397230895,
+        "mean_nearest_p00_per_1000": 4.021256430317377,
+        "mean_nearest_p05_per_1000": 4.221056699470293,
+        "mean_nearest_p100_per_1000": 11.686889058507656,
+        "mean_nearest_p25_per_1000": 4.552734495219642,
+        "mean_nearest_p50_per_1000": 4.712369648096221,
+        "mean_nearest_p75_per_1000": 4.84645929301172,
+        "mean_nearest_p95_per_1000": 5.023920359088067,
+        "mean_nearest_spread_sd_per_1000": 0.44260507728492676,
+        "median_nearest_mean_per_1000": 4.428245097573954,
+        "median_nearest_p00_per_1000": 4.153137506607264,
+        "median_nearest_p05_per_1000": 4.153137506607264,
+        "median_nearest_p100_per_1000": 12.180267965895249,
+        "median_nearest_p25_per_1000": 4.30416068866571,
+        "median_nearest_p50_per_1000": 4.30416068866571,
+        "median_nearest_p75_per_1000": 4.530695461753379,
+        "median_nearest_p95_per_1000": 4.681718643811825,
+        "median_nearest_spread_sd_per_1000": 0.45030078296539294,
+        "relative_vs_random_percent": 0.0,
+        "sample_size": 3,
+        "strategy": "random",
+        "unique_stratum_subsets": 946,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 2.2339609210011018,
+        "within_discovery_mean_nearest_p00_per_1000": 0.8192147411162691,
+        "within_discovery_mean_nearest_p05_per_1000": 1.5137663694539756,
+        "within_discovery_mean_nearest_p100_per_1000": 11.360173499392515,
+        "within_discovery_mean_nearest_p25_per_1000": 1.7393472401961367,
+        "within_discovery_mean_nearest_p50_per_1000": 2.4714956803242036,
+        "within_discovery_mean_nearest_p75_per_1000": 2.627819266189385,
+        "within_discovery_mean_nearest_p95_per_1000": 2.807888206869531,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.6734922012323858,
+        "worst_nearest_mean_per_1000": 10.577236383687996,
+        "worst_nearest_p00_per_1000": 6.24107075719979,
+        "worst_nearest_p05_per_1000": 6.24107075719979,
+        "worst_nearest_p100_per_1000": 13.234077750206783,
+        "worst_nearest_p25_per_1000": 9.474396571170765,
+        "worst_nearest_p50_per_1000": 12.181367020076697,
+        "worst_nearest_p75_per_1000": 12.256560643657417,
+        "worst_nearest_p95_per_1000": 12.5573351379803,
+        "worst_nearest_spread_sd_per_1000": 2.3784880079796453
+      },
+      {
+        "analysis": "primary",
+        "delta_vs_random_per_1000": 0.18219412425990109,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.0018738043909392028,
+        "mean_nearest_mean_per_1000": 4.8778017639829905,
+        "mean_nearest_p00_per_1000": 4.492541364426181,
+        "mean_nearest_p05_per_1000": 4.629641202925023,
+        "mean_nearest_p100_per_1000": 5.203768565523706,
+        "mean_nearest_p25_per_1000": 4.7474666867008555,
+        "mean_nearest_p50_per_1000": 4.879139171765442,
+        "mean_nearest_p75_per_1000": 5.010090795300618,
+        "mean_nearest_p95_per_1000": 5.100010277563185,
+        "mean_nearest_spread_sd_per_1000": 0.15602005850539974,
+        "median_nearest_mean_per_1000": 4.488767254001718,
+        "median_nearest_p00_per_1000": 4.153137506607264,
+        "median_nearest_p05_per_1000": 4.228649097636487,
+        "median_nearest_p100_per_1000": 4.832741825870271,
+        "median_nearest_p25_per_1000": 4.379672279694933,
+        "median_nearest_p50_per_1000": 4.530695461753379,
+        "median_nearest_p75_per_1000": 4.606207052782602,
+        "median_nearest_p95_per_1000": 4.681718643811825,
+        "median_nearest_spread_sd_per_1000": 0.179449133717327,
+        "relative_vs_random_percent": 3.880096853037873,
+        "sample_size": 3,
+        "strategy": "geographic",
+        "unique_stratum_subsets": 336,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 2.5136671712789425,
+        "within_discovery_mean_nearest_p00_per_1000": 1.505851251182321,
+        "within_discovery_mean_nearest_p05_per_1000": 1.7591350358752738,
+        "within_discovery_mean_nearest_p100_per_1000": 3.152195851686514,
+        "within_discovery_mean_nearest_p25_per_1000": 2.4358776481017568,
+        "within_discovery_mean_nearest_p50_per_1000": 2.6258404866214713,
+        "within_discovery_mean_nearest_p75_per_1000": 2.774248954214998,
+        "within_discovery_mean_nearest_p95_per_1000": 2.9464027766234895,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.3876125094141317,
+        "worst_nearest_mean_per_1000": 11.884264572436615,
+        "worst_nearest_p00_per_1000": 9.474396571170765,
+        "worst_nearest_p05_per_1000": 9.474396571170765,
+        "worst_nearest_p100_per_1000": 12.782916008722461,
+        "worst_nearest_p25_per_1000": 12.106173396495977,
+        "worst_nearest_p50_per_1000": 12.331754267238138,
+        "worst_nearest_p75_per_1000": 12.5573351379803,
+        "worst_nearest_p95_per_1000": 12.63252876156102,
+        "worst_nearest_spread_sd_per_1000": 1.0562832520426406
+      },
+      {
+        "analysis": "primary",
+        "delta_vs_random_per_1000": 0.1281957263710165,
+        "distinct_exact_eligible": 6.000000000000001,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.000000000000001,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.003864116930808267,
+        "mean_nearest_mean_per_1000": 4.823803366094106,
+        "mean_nearest_p00_per_1000": 4.089614269936213,
+        "mean_nearest_p05_per_1000": 4.186408797562787,
+        "mean_nearest_p100_per_1000": 12.115114671049959,
+        "mean_nearest_p25_per_1000": 4.609261827411435,
+        "mean_nearest_p50_per_1000": 4.712369648096221,
+        "mean_nearest_p75_per_1000": 4.919744000241739,
+        "mean_nearest_p95_per_1000": 5.120939154554001,
+        "mean_nearest_spread_sd_per_1000": 0.8705264539109709,
+        "median_nearest_mean_per_1000": 4.517155809476833,
+        "median_nearest_p00_per_1000": 4.153137506607264,
+        "median_nearest_p05_per_1000": 4.153137506607264,
+        "median_nearest_p100_per_1000": 12.560901339829476,
+        "median_nearest_p25_per_1000": 4.30416068866571,
+        "median_nearest_p50_per_1000": 4.30416068866571,
+        "median_nearest_p75_per_1000": 4.530695461753379,
+        "median_nearest_p95_per_1000": 4.681718643811825,
+        "median_nearest_spread_sd_per_1000": 0.9282516186370998,
+        "relative_vs_random_percent": 2.730120065538033,
+        "sample_size": 3,
+        "strategy": "chronological",
+        "unique_stratum_subsets": 518,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 2.442594553002538,
+        "within_discovery_mean_nearest_p00_per_1000": 0.87857812815368,
+        "within_discovery_mean_nearest_p05_per_1000": 1.4365939663053413,
+        "within_discovery_mean_nearest_p100_per_1000": 11.06335656420546,
+        "within_discovery_mean_nearest_p25_per_1000": 1.8184984229126844,
+        "within_discovery_mean_nearest_p50_per_1000": 2.564498320016147,
+        "within_discovery_mean_nearest_p75_per_1000": 2.665416077979745,
+        "within_discovery_mean_nearest_p95_per_1000": 2.8791242713144243,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 1.1198802382612312,
+        "worst_nearest_mean_per_1000": 11.045813831737586,
+        "worst_nearest_p00_per_1000": 6.24107075719979,
+        "worst_nearest_p05_per_1000": 6.466651627941951,
+        "worst_nearest_p100_per_1000": 13.685239491691105,
+        "worst_nearest_p25_per_1000": 11.053462666365892,
+        "worst_nearest_p50_per_1000": 12.256560643657417,
+        "worst_nearest_p75_per_1000": 12.40694789081886,
+        "worst_nearest_p95_per_1000": 12.63252876156102,
+        "worst_nearest_spread_sd_per_1000": 2.260370962358576
+      },
+      {
+        "analysis": "primary",
+        "delta_vs_random_per_1000": -0.40613847846844053,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.0,
+        "mean_nearest_mean_per_1000": 4.289469161254649,
+        "mean_nearest_p00_per_1000": 4.289469161254649,
+        "mean_nearest_p05_per_1000": 4.289469161254649,
+        "mean_nearest_p100_per_1000": 4.289469161254649,
+        "mean_nearest_p25_per_1000": 4.289469161254649,
+        "mean_nearest_p50_per_1000": 4.289469161254649,
+        "mean_nearest_p75_per_1000": 4.289469161254649,
+        "mean_nearest_p95_per_1000": 4.289469161254649,
+        "mean_nearest_spread_sd_per_1000": 0.0,
+        "median_nearest_mean_per_1000": 4.228649097636487,
+        "median_nearest_p00_per_1000": 4.228649097636487,
+        "median_nearest_p05_per_1000": 4.228649097636487,
+        "median_nearest_p100_per_1000": 4.228649097636487,
+        "median_nearest_p25_per_1000": 4.228649097636487,
+        "median_nearest_p50_per_1000": 4.228649097636487,
+        "median_nearest_p75_per_1000": 4.228649097636487,
+        "median_nearest_p95_per_1000": 4.228649097636487,
+        "median_nearest_spread_sd_per_1000": 0.0,
+        "relative_vs_random_percent": -8.649327406162744,
+        "sample_size": 3,
+        "strategy": "metadata_maximin",
+        "unique_stratum_subsets": 1,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 1.689877750998294,
+        "within_discovery_mean_nearest_p00_per_1000": 1.689877750998294,
+        "within_discovery_mean_nearest_p05_per_1000": 1.689877750998294,
+        "within_discovery_mean_nearest_p100_per_1000": 1.689877750998294,
+        "within_discovery_mean_nearest_p25_per_1000": 1.689877750998294,
+        "within_discovery_mean_nearest_p50_per_1000": 1.689877750998294,
+        "within_discovery_mean_nearest_p75_per_1000": 1.689877750998294,
+        "within_discovery_mean_nearest_p95_per_1000": 1.689877750998294,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.0,
+        "worst_nearest_mean_per_1000": 6.993006993006993,
+        "worst_nearest_p00_per_1000": 6.993006993006993,
+        "worst_nearest_p05_per_1000": 6.993006993006993,
+        "worst_nearest_p100_per_1000": 6.993006993006993,
+        "worst_nearest_p25_per_1000": 6.993006993006993,
+        "worst_nearest_p50_per_1000": 6.993006993006993,
+        "worst_nearest_p75_per_1000": 6.993006993006993,
+        "worst_nearest_p95_per_1000": 6.993006993006993,
+        "worst_nearest_spread_sd_per_1000": 0.0
+      },
+      {
+        "analysis": "primary",
+        "delta_vs_random_per_1000": 0.0,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.007524218884921879,
+        "mean_nearest_mean_per_1000": 4.528129837757379,
+        "mean_nearest_p00_per_1000": 4.035055974613206,
+        "mean_nearest_p05_per_1000": 4.137592734041462,
+        "mean_nearest_p100_per_1000": 5.071956635456679,
+        "mean_nearest_p25_per_1000": 4.31081818586918,
+        "mean_nearest_p50_per_1000": 4.602997104706082,
+        "mean_nearest_p75_per_1000": 4.712369648096221,
+        "mean_nearest_p95_per_1000": 4.860130860935488,
+        "mean_nearest_spread_sd_per_1000": 0.23769863711969114,
+        "median_nearest_mean_per_1000": 4.321243390940589,
+        "median_nearest_p00_per_1000": 4.153137506607264,
+        "median_nearest_p05_per_1000": 4.153137506607264,
+        "median_nearest_p100_per_1000": 4.832741825870271,
+        "median_nearest_p25_per_1000": 4.228649097636487,
+        "median_nearest_p50_per_1000": 4.30416068866571,
+        "median_nearest_p75_per_1000": 4.379672279694933,
+        "median_nearest_p95_per_1000": 4.606207052782602,
+        "median_nearest_spread_sd_per_1000": 0.13642620888214718,
+        "relative_vs_random_percent": 0.0,
+        "sample_size": 5,
+        "strategy": "random",
+        "unique_stratum_subsets": 998,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 1.833954295753956,
+        "within_discovery_mean_nearest_p00_per_1000": 0.6154004456211587,
+        "within_discovery_mean_nearest_p05_per_1000": 0.8548327733387155,
+        "within_discovery_mean_nearest_p100_per_1000": 2.847463798227805,
+        "within_discovery_mean_nearest_p25_per_1000": 1.460339321120306,
+        "within_discovery_mean_nearest_p50_per_1000": 1.6127053478496602,
+        "within_discovery_mean_nearest_p75_per_1000": 2.4259837502621884,
+        "within_discovery_mean_nearest_p95_per_1000": 2.558561981312406,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.5607992930027412,
+        "worst_nearest_mean_per_1000": 9.829816281429183,
+        "worst_nearest_p00_per_1000": 6.24107075719979,
+        "worst_nearest_p05_per_1000": 6.24107075719979,
+        "worst_nearest_p100_per_1000": 12.63252876156102,
+        "worst_nearest_p25_per_1000": 6.993006993006993,
+        "worst_nearest_p50_per_1000": 11.053462666365892,
+        "worst_nearest_p75_per_1000": 12.181367020076697,
+        "worst_nearest_p95_per_1000": 12.331754267238138,
+        "worst_nearest_spread_sd_per_1000": 2.521944457832688
+      },
+      {
+        "analysis": "primary",
+        "delta_vs_random_per_1000": 0.25792428581721505,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.0015919779233067944,
+        "mean_nearest_mean_per_1000": 4.786054123574594,
+        "mean_nearest_p00_per_1000": 4.45203879628811,
+        "mean_nearest_p05_per_1000": 4.547739771754482,
+        "mean_nearest_p100_per_1000": 5.100010277563185,
+        "mean_nearest_p25_per_1000": 4.712764162627829,
+        "mean_nearest_p50_per_1000": 4.812907351164072,
+        "mean_nearest_p75_per_1000": 4.879139171765442,
+        "mean_nearest_p95_per_1000": 5.010090795300618,
+        "mean_nearest_spread_sd_per_1000": 0.13617221270760016,
+        "median_nearest_mean_per_1000": 4.425715669391574,
+        "median_nearest_p00_per_1000": 4.153137506607264,
+        "median_nearest_p05_per_1000": 4.153137506607264,
+        "median_nearest_p100_per_1000": 4.681718643811825,
+        "median_nearest_p25_per_1000": 4.30416068866571,
+        "median_nearest_p50_per_1000": 4.379672279694933,
+        "median_nearest_p75_per_1000": 4.606207052782602,
+        "median_nearest_p95_per_1000": 4.681718643811825,
+        "median_nearest_spread_sd_per_1000": 0.16073692942054335,
+        "relative_vs_random_percent": 5.6960443948965045,
+        "sample_size": 5,
+        "strategy": "geographic",
+        "unique_stratum_subsets": 355,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 2.2185489078528127,
+        "within_discovery_mean_nearest_p00_per_1000": 1.3950395953791541,
+        "within_discovery_mean_nearest_p05_per_1000": 1.5117875898860618,
+        "within_discovery_mean_nearest_p100_per_1000": 2.906827185265216,
+        "within_discovery_mean_nearest_p25_per_1000": 1.697792869269949,
+        "within_discovery_mean_nearest_p50_per_1000": 2.433898868533843,
+        "within_discovery_mean_nearest_p75_per_1000": 2.5981375726706797,
+        "within_discovery_mean_nearest_p95_per_1000": 2.718843126313415,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.4542235634055891,
+        "worst_nearest_mean_per_1000": 11.466441573968455,
+        "worst_nearest_p00_per_1000": 9.474396571170765,
+        "worst_nearest_p05_per_1000": 9.474396571170765,
+        "worst_nearest_p100_per_1000": 12.63252876156102,
+        "worst_nearest_p25_per_1000": 11.053462666365892,
+        "worst_nearest_p50_per_1000": 12.256560643657417,
+        "worst_nearest_p75_per_1000": 12.331754267238138,
+        "worst_nearest_p95_per_1000": 12.5573351379803,
+        "worst_nearest_spread_sd_per_1000": 1.1953701348092862
+      },
+      {
+        "analysis": "primary",
+        "delta_vs_random_per_1000": 0.05636264616825509,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.0054284335040795184,
+        "mean_nearest_mean_per_1000": 4.584492483925634,
+        "mean_nearest_p00_per_1000": 4.021256430317377,
+        "mean_nearest_p05_per_1000": 4.110249598193928,
+        "mean_nearest_p100_per_1000": 5.079147672548048,
+        "mean_nearest_p25_per_1000": 4.31081818586918,
+        "mean_nearest_p50_per_1000": 4.68620359270609,
+        "mean_nearest_p75_per_1000": 4.712369648096221,
+        "mean_nearest_p95_per_1000": 5.05174672443715,
+        "mean_nearest_spread_sd_per_1000": 0.27710825456241434,
+        "median_nearest_mean_per_1000": 4.323295042920505,
+        "median_nearest_p00_per_1000": 4.153137506607264,
+        "median_nearest_p05_per_1000": 4.153137506607264,
+        "median_nearest_p100_per_1000": 4.681718643811825,
+        "median_nearest_p25_per_1000": 4.228649097636487,
+        "median_nearest_p50_per_1000": 4.30416068866571,
+        "median_nearest_p75_per_1000": 4.379672279694933,
+        "median_nearest_p95_per_1000": 4.606207052782602,
+        "median_nearest_spread_sd_per_1000": 0.12505314856328237,
+        "relative_vs_random_percent": 1.244722395066522,
+        "sample_size": 5,
+        "strategy": "chronological",
+        "unique_stratum_subsets": 622,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 1.9887473198169294,
+        "within_discovery_mean_nearest_p00_per_1000": 0.6688274939548284,
+        "within_discovery_mean_nearest_p05_per_1000": 0.8172359615483554,
+        "within_discovery_mean_nearest_p100_per_1000": 2.843506239091978,
+        "within_discovery_mean_nearest_p25_per_1000": 1.4306576276016005,
+        "within_discovery_mean_nearest_p50_per_1000": 2.4279625298301024,
+        "within_discovery_mean_nearest_p75_per_1000": 2.511071271682477,
+        "within_discovery_mean_nearest_p95_per_1000": 2.5922012339669385,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.6599854640762882,
+        "worst_nearest_mean_per_1000": 10.393515769859855,
+        "worst_nearest_p00_per_1000": 6.24107075719979,
+        "worst_nearest_p05_per_1000": 6.24107075719979,
+        "worst_nearest_p100_per_1000": 12.63252876156102,
+        "worst_nearest_p25_per_1000": 6.993006993006993,
+        "worst_nearest_p50_per_1000": 12.181367020076697,
+        "worst_nearest_p75_per_1000": 12.256560643657417,
+        "worst_nearest_p95_per_1000": 12.48214151439958,
+        "worst_nearest_spread_sd_per_1000": 2.5615851292591985
+      },
+      {
+        "analysis": "primary",
+        "delta_vs_random_per_1000": -0.3685405717785192,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.0,
+        "mean_nearest_mean_per_1000": 4.15958926597886,
+        "mean_nearest_p00_per_1000": 4.15958926597886,
+        "mean_nearest_p05_per_1000": 4.15958926597886,
+        "mean_nearest_p100_per_1000": 4.15958926597886,
+        "mean_nearest_p25_per_1000": 4.15958926597886,
+        "mean_nearest_p50_per_1000": 4.15958926597886,
+        "mean_nearest_p75_per_1000": 4.15958926597886,
+        "mean_nearest_p95_per_1000": 4.15958926597886,
+        "mean_nearest_spread_sd_per_1000": 0.0,
+        "median_nearest_mean_per_1000": 4.228649097636487,
+        "median_nearest_p00_per_1000": 4.228649097636487,
+        "median_nearest_p05_per_1000": 4.228649097636487,
+        "median_nearest_p100_per_1000": 4.228649097636487,
+        "median_nearest_p25_per_1000": 4.228649097636487,
+        "median_nearest_p50_per_1000": 4.228649097636487,
+        "median_nearest_p75_per_1000": 4.228649097636487,
+        "median_nearest_p95_per_1000": 4.228649097636487,
+        "median_nearest_spread_sd_per_1000": 0.0,
+        "relative_vs_random_percent": -8.138913524640545,
+        "sample_size": 5,
+        "strategy": "metadata_maximin",
+        "unique_stratum_subsets": 1,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p00_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p05_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p100_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p25_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p50_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p75_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p95_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.0,
+        "worst_nearest_mean_per_1000": 6.24107075719979,
+        "worst_nearest_p00_per_1000": 6.24107075719979,
+        "worst_nearest_p05_per_1000": 6.24107075719979,
+        "worst_nearest_p100_per_1000": 6.24107075719979,
+        "worst_nearest_p25_per_1000": 6.24107075719979,
+        "worst_nearest_p50_per_1000": 6.24107075719979,
+        "worst_nearest_p75_per_1000": 6.24107075719979,
+        "worst_nearest_p95_per_1000": 6.24107075719979,
+        "worst_nearest_spread_sd_per_1000": 0.0
+      },
+      {
+        "analysis": "benchmark",
+        "delta_vs_random_per_1000": null,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.0,
+        "mean_nearest_mean_per_1000": 3.9866933512467897,
+        "mean_nearest_p00_per_1000": 3.9866933512467897,
+        "mean_nearest_p05_per_1000": 3.9866933512467897,
+        "mean_nearest_p100_per_1000": 3.9866933512467897,
+        "mean_nearest_p25_per_1000": 3.9866933512467897,
+        "mean_nearest_p50_per_1000": 3.9866933512467897,
+        "mean_nearest_p75_per_1000": 3.9866933512467897,
+        "mean_nearest_p95_per_1000": 3.9866933512467897,
+        "mean_nearest_spread_sd_per_1000": 0.0,
+        "median_nearest_mean_per_1000": 4.153137506607264,
+        "median_nearest_p00_per_1000": 4.153137506607264,
+        "median_nearest_p05_per_1000": 4.153137506607264,
+        "median_nearest_p100_per_1000": 4.153137506607264,
+        "median_nearest_p25_per_1000": 4.153137506607264,
+        "median_nearest_p50_per_1000": 4.153137506607264,
+        "median_nearest_p75_per_1000": 4.153137506607264,
+        "median_nearest_p95_per_1000": 4.153137506607264,
+        "median_nearest_spread_sd_per_1000": 0.0,
+        "relative_vs_random_percent": null,
+        "sample_size": 38,
+        "strategy": "full_discovery",
+        "unique_stratum_subsets": 1,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 0.0,
+        "within_discovery_mean_nearest_p00_per_1000": 0.0,
+        "within_discovery_mean_nearest_p05_per_1000": 0.0,
+        "within_discovery_mean_nearest_p100_per_1000": 0.0,
+        "within_discovery_mean_nearest_p25_per_1000": 0.0,
+        "within_discovery_mean_nearest_p50_per_1000": 0.0,
+        "within_discovery_mean_nearest_p75_per_1000": 0.0,
+        "within_discovery_mean_nearest_p95_per_1000": 0.0,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.0,
+        "worst_nearest_mean_per_1000": 6.24107075719979,
+        "worst_nearest_p00_per_1000": 6.24107075719979,
+        "worst_nearest_p05_per_1000": 6.24107075719979,
+        "worst_nearest_p100_per_1000": 6.24107075719979,
+        "worst_nearest_p25_per_1000": 6.24107075719979,
+        "worst_nearest_p50_per_1000": 6.24107075719979,
+        "worst_nearest_p75_per_1000": 6.24107075719979,
+        "worst_nearest_p95_per_1000": 6.24107075719979,
+        "worst_nearest_spread_sd_per_1000": 0.0
+      },
+      {
+        "analysis": "strict_overlap",
+        "delta_vs_random_per_1000": 0.0,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.007524218884921879,
+        "mean_nearest_mean_per_1000": 4.528129837757379,
+        "mean_nearest_p00_per_1000": 4.035055974613206,
+        "mean_nearest_p05_per_1000": 4.137592734041462,
+        "mean_nearest_p100_per_1000": 5.071956635456679,
+        "mean_nearest_p25_per_1000": 4.31081818586918,
+        "mean_nearest_p50_per_1000": 4.602997104706082,
+        "mean_nearest_p75_per_1000": 4.712369648096221,
+        "mean_nearest_p95_per_1000": 4.860130860935488,
+        "mean_nearest_spread_sd_per_1000": 0.23769863711969114,
+        "median_nearest_mean_per_1000": 4.321243390940589,
+        "median_nearest_p00_per_1000": 4.153137506607264,
+        "median_nearest_p05_per_1000": 4.153137506607264,
+        "median_nearest_p100_per_1000": 4.832741825870271,
+        "median_nearest_p25_per_1000": 4.228649097636487,
+        "median_nearest_p50_per_1000": 4.30416068866571,
+        "median_nearest_p75_per_1000": 4.379672279694933,
+        "median_nearest_p95_per_1000": 4.606207052782602,
+        "median_nearest_spread_sd_per_1000": 0.13642620888214718,
+        "relative_vs_random_percent": 0.0,
+        "sample_size": 5,
+        "strategy": "random",
+        "unique_stratum_subsets": 998,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 1.833954295753956,
+        "within_discovery_mean_nearest_p00_per_1000": 0.6154004456211587,
+        "within_discovery_mean_nearest_p05_per_1000": 0.8548327733387155,
+        "within_discovery_mean_nearest_p100_per_1000": 2.847463798227805,
+        "within_discovery_mean_nearest_p25_per_1000": 1.460339321120306,
+        "within_discovery_mean_nearest_p50_per_1000": 1.6127053478496602,
+        "within_discovery_mean_nearest_p75_per_1000": 2.4259837502621884,
+        "within_discovery_mean_nearest_p95_per_1000": 2.558561981312406,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.5607992930027412,
+        "worst_nearest_mean_per_1000": 9.829816281429183,
+        "worst_nearest_p00_per_1000": 6.24107075719979,
+        "worst_nearest_p05_per_1000": 6.24107075719979,
+        "worst_nearest_p100_per_1000": 12.63252876156102,
+        "worst_nearest_p25_per_1000": 6.993006993006993,
+        "worst_nearest_p50_per_1000": 11.053462666365892,
+        "worst_nearest_p75_per_1000": 12.181367020076697,
+        "worst_nearest_p95_per_1000": 12.331754267238138,
+        "worst_nearest_spread_sd_per_1000": 2.521944457832688
+      },
+      {
+        "analysis": "strict_overlap",
+        "delta_vs_random_per_1000": 0.25792428581721505,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.0015919779233067944,
+        "mean_nearest_mean_per_1000": 4.786054123574594,
+        "mean_nearest_p00_per_1000": 4.45203879628811,
+        "mean_nearest_p05_per_1000": 4.547739771754482,
+        "mean_nearest_p100_per_1000": 5.100010277563185,
+        "mean_nearest_p25_per_1000": 4.712764162627829,
+        "mean_nearest_p50_per_1000": 4.812907351164072,
+        "mean_nearest_p75_per_1000": 4.879139171765442,
+        "mean_nearest_p95_per_1000": 5.010090795300618,
+        "mean_nearest_spread_sd_per_1000": 0.13617221270760016,
+        "median_nearest_mean_per_1000": 4.425715669391574,
+        "median_nearest_p00_per_1000": 4.153137506607264,
+        "median_nearest_p05_per_1000": 4.153137506607264,
+        "median_nearest_p100_per_1000": 4.681718643811825,
+        "median_nearest_p25_per_1000": 4.30416068866571,
+        "median_nearest_p50_per_1000": 4.379672279694933,
+        "median_nearest_p75_per_1000": 4.606207052782602,
+        "median_nearest_p95_per_1000": 4.681718643811825,
+        "median_nearest_spread_sd_per_1000": 0.16073692942054335,
+        "relative_vs_random_percent": 5.6960443948965045,
+        "sample_size": 5,
+        "strategy": "geographic",
+        "unique_stratum_subsets": 355,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 2.2185489078528127,
+        "within_discovery_mean_nearest_p00_per_1000": 1.3950395953791541,
+        "within_discovery_mean_nearest_p05_per_1000": 1.5117875898860618,
+        "within_discovery_mean_nearest_p100_per_1000": 2.906827185265216,
+        "within_discovery_mean_nearest_p25_per_1000": 1.697792869269949,
+        "within_discovery_mean_nearest_p50_per_1000": 2.433898868533843,
+        "within_discovery_mean_nearest_p75_per_1000": 2.5981375726706797,
+        "within_discovery_mean_nearest_p95_per_1000": 2.718843126313415,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.4542235634055891,
+        "worst_nearest_mean_per_1000": 11.466441573968455,
+        "worst_nearest_p00_per_1000": 9.474396571170765,
+        "worst_nearest_p05_per_1000": 9.474396571170765,
+        "worst_nearest_p100_per_1000": 12.63252876156102,
+        "worst_nearest_p25_per_1000": 11.053462666365892,
+        "worst_nearest_p50_per_1000": 12.256560643657417,
+        "worst_nearest_p75_per_1000": 12.331754267238138,
+        "worst_nearest_p95_per_1000": 12.5573351379803,
+        "worst_nearest_spread_sd_per_1000": 1.1953701348092862
+      },
+      {
+        "analysis": "strict_overlap",
+        "delta_vs_random_per_1000": 0.05636264616825509,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.0054284335040795184,
+        "mean_nearest_mean_per_1000": 4.584492483925634,
+        "mean_nearest_p00_per_1000": 4.021256430317377,
+        "mean_nearest_p05_per_1000": 4.110249598193928,
+        "mean_nearest_p100_per_1000": 5.079147672548048,
+        "mean_nearest_p25_per_1000": 4.31081818586918,
+        "mean_nearest_p50_per_1000": 4.68620359270609,
+        "mean_nearest_p75_per_1000": 4.712369648096221,
+        "mean_nearest_p95_per_1000": 5.05174672443715,
+        "mean_nearest_spread_sd_per_1000": 0.27710825456241434,
+        "median_nearest_mean_per_1000": 4.323295042920505,
+        "median_nearest_p00_per_1000": 4.153137506607264,
+        "median_nearest_p05_per_1000": 4.153137506607264,
+        "median_nearest_p100_per_1000": 4.681718643811825,
+        "median_nearest_p25_per_1000": 4.228649097636487,
+        "median_nearest_p50_per_1000": 4.30416068866571,
+        "median_nearest_p75_per_1000": 4.379672279694933,
+        "median_nearest_p95_per_1000": 4.606207052782602,
+        "median_nearest_spread_sd_per_1000": 0.12505314856328237,
+        "relative_vs_random_percent": 1.244722395066522,
+        "sample_size": 5,
+        "strategy": "chronological",
+        "unique_stratum_subsets": 622,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 1.9887473198169294,
+        "within_discovery_mean_nearest_p00_per_1000": 0.6688274939548284,
+        "within_discovery_mean_nearest_p05_per_1000": 0.8172359615483554,
+        "within_discovery_mean_nearest_p100_per_1000": 2.843506239091978,
+        "within_discovery_mean_nearest_p25_per_1000": 1.4306576276016005,
+        "within_discovery_mean_nearest_p50_per_1000": 2.4279625298301024,
+        "within_discovery_mean_nearest_p75_per_1000": 2.511071271682477,
+        "within_discovery_mean_nearest_p95_per_1000": 2.5922012339669385,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.6599854640762882,
+        "worst_nearest_mean_per_1000": 10.393515769859855,
+        "worst_nearest_p00_per_1000": 6.24107075719979,
+        "worst_nearest_p05_per_1000": 6.24107075719979,
+        "worst_nearest_p100_per_1000": 12.63252876156102,
+        "worst_nearest_p25_per_1000": 6.993006993006993,
+        "worst_nearest_p50_per_1000": 12.181367020076697,
+        "worst_nearest_p75_per_1000": 12.256560643657417,
+        "worst_nearest_p95_per_1000": 12.48214151439958,
+        "worst_nearest_spread_sd_per_1000": 2.5615851292591985
+      },
+      {
+        "analysis": "strict_overlap",
+        "delta_vs_random_per_1000": -0.3685405717785192,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.0,
+        "mean_nearest_mean_per_1000": 4.15958926597886,
+        "mean_nearest_p00_per_1000": 4.15958926597886,
+        "mean_nearest_p05_per_1000": 4.15958926597886,
+        "mean_nearest_p100_per_1000": 4.15958926597886,
+        "mean_nearest_p25_per_1000": 4.15958926597886,
+        "mean_nearest_p50_per_1000": 4.15958926597886,
+        "mean_nearest_p75_per_1000": 4.15958926597886,
+        "mean_nearest_p95_per_1000": 4.15958926597886,
+        "mean_nearest_spread_sd_per_1000": 0.0,
+        "median_nearest_mean_per_1000": 4.228649097636487,
+        "median_nearest_p00_per_1000": 4.228649097636487,
+        "median_nearest_p05_per_1000": 4.228649097636487,
+        "median_nearest_p100_per_1000": 4.228649097636487,
+        "median_nearest_p25_per_1000": 4.228649097636487,
+        "median_nearest_p50_per_1000": 4.228649097636487,
+        "median_nearest_p75_per_1000": 4.228649097636487,
+        "median_nearest_p95_per_1000": 4.228649097636487,
+        "median_nearest_spread_sd_per_1000": 0.0,
+        "relative_vs_random_percent": -8.138913524640545,
+        "sample_size": 5,
+        "strategy": "metadata_maximin",
+        "unique_stratum_subsets": 1,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p00_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p05_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p100_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p25_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p50_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p75_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p95_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.0,
+        "worst_nearest_mean_per_1000": 6.24107075719979,
+        "worst_nearest_p00_per_1000": 6.24107075719979,
+        "worst_nearest_p05_per_1000": 6.24107075719979,
+        "worst_nearest_p100_per_1000": 6.24107075719979,
+        "worst_nearest_p25_per_1000": 6.24107075719979,
+        "worst_nearest_p50_per_1000": 6.24107075719979,
+        "worst_nearest_p75_per_1000": 6.24107075719979,
+        "worst_nearest_p95_per_1000": 6.24107075719979,
+        "worst_nearest_spread_sd_per_1000": 0.0
+      },
+      {
+        "analysis": "missing_as_mismatch",
+        "delta_vs_random_per_1000": 0.0,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.007510075097243941,
+        "mean_nearest_mean_per_1000": 15.981460751744232,
+        "mean_nearest_p00_per_1000": 15.489886457628392,
+        "mean_nearest_p05_per_1000": 15.592423217056647,
+        "mean_nearest_p100_per_1000": 16.52208983587283,
+        "mean_nearest_p25_per_1000": 15.76331781610374,
+        "mean_nearest_p50_per_1000": 16.057256526464737,
+        "mean_nearest_p75_per_1000": 16.166629069854874,
+        "mean_nearest_p95_per_1000": 16.310180533054435,
+        "mean_nearest_spread_sd_per_1000": 0.23725181877134494,
+        "median_nearest_mean_per_1000": 7.828717506136861,
+        "median_nearest_p00_per_1000": 6.24107075719979,
+        "median_nearest_p05_per_1000": 6.24107075719979,
+        "median_nearest_p100_per_1000": 8.948041206105723,
+        "median_nearest_p25_per_1000": 6.993006993006993,
+        "median_nearest_p50_per_1000": 8.421685841040679,
+        "median_nearest_p75_per_1000": 8.4968794646214,
+        "median_nearest_p95_per_1000": 8.72246033536356,
+        "median_nearest_spread_sd_per_1000": 0.9531505008888388,
+        "relative_vs_random_percent": 0.0,
+        "sample_size": 5,
+        "strategy": "random",
+        "unique_stratum_subsets": 998,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 1.833954295753956,
+        "within_discovery_mean_nearest_p00_per_1000": 0.6154004456211587,
+        "within_discovery_mean_nearest_p05_per_1000": 0.8548327733387155,
+        "within_discovery_mean_nearest_p100_per_1000": 2.847463798227805,
+        "within_discovery_mean_nearest_p25_per_1000": 1.460339321120306,
+        "within_discovery_mean_nearest_p50_per_1000": 1.6127053478496602,
+        "within_discovery_mean_nearest_p75_per_1000": 2.4259837502621884,
+        "within_discovery_mean_nearest_p95_per_1000": 2.558561981312406,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.5607992930027412,
+        "worst_nearest_mean_per_1000": 52.989375570020734,
+        "worst_nearest_p00_per_1000": 52.78592375366569,
+        "worst_nearest_p05_per_1000": 52.78592375366569,
+        "worst_nearest_p100_per_1000": 53.53785998947289,
+        "worst_nearest_p25_per_1000": 52.86111737724641,
+        "worst_nearest_p50_per_1000": 53.01150462440785,
+        "worst_nearest_p75_per_1000": 53.08669824798857,
+        "worst_nearest_p95_per_1000": 53.23708549515001,
+        "worst_nearest_spread_sd_per_1000": 0.13565588684390326
+      },
+      {
+        "analysis": "missing_as_mismatch",
+        "delta_vs_random_per_1000": 0.25643525154766394,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.001578152263106565,
+        "mean_nearest_mean_per_1000": 16.237896003291898,
+        "mean_nearest_p00_per_1000": 15.906869279303296,
+        "mean_nearest_p05_per_1000": 16.00257025476967,
+        "mean_nearest_p100_per_1000": 16.54943297172036,
+        "mean_nearest_p25_per_1000": 16.166629069854878,
+        "mean_nearest_p50_per_1000": 16.26233004532125,
+        "mean_nearest_p75_per_1000": 16.330687884940083,
+        "mean_nearest_p95_per_1000": 16.460567780215875,
+        "mean_nearest_spread_sd_per_1000": 0.1350042695293602,
+        "median_nearest_mean_per_1000": 8.61792259641722,
+        "median_nearest_p00_per_1000": 8.346492217459959,
+        "median_nearest_p05_per_1000": 8.346492217459959,
+        "median_nearest_p100_per_1000": 8.872847582525003,
+        "median_nearest_p25_per_1000": 8.4968794646214,
+        "median_nearest_p50_per_1000": 8.57207308820212,
+        "median_nearest_p75_per_1000": 8.79765395894428,
+        "median_nearest_p95_per_1000": 8.872847582525003,
+        "median_nearest_spread_sd_per_1000": 0.16006009145922653,
+        "relative_vs_random_percent": 1.6045795533407459,
+        "sample_size": 5,
+        "strategy": "geographic",
+        "unique_stratum_subsets": 355,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 2.2185489078528127,
+        "within_discovery_mean_nearest_p00_per_1000": 1.3950395953791541,
+        "within_discovery_mean_nearest_p05_per_1000": 1.5117875898860618,
+        "within_discovery_mean_nearest_p100_per_1000": 2.906827185265216,
+        "within_discovery_mean_nearest_p25_per_1000": 1.697792869269949,
+        "within_discovery_mean_nearest_p50_per_1000": 2.433898868533843,
+        "within_discovery_mean_nearest_p75_per_1000": 2.5981375726706797,
+        "within_discovery_mean_nearest_p95_per_1000": 2.718843126313415,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.4542235634055891,
+        "worst_nearest_mean_per_1000": 53.12706387975205,
+        "worst_nearest_p00_per_1000": 52.78592375366569,
+        "worst_nearest_p05_per_1000": 52.78592375366569,
+        "worst_nearest_p100_per_1000": 53.38747274231145,
+        "worst_nearest_p25_per_1000": 53.01150462440785,
+        "worst_nearest_p50_per_1000": 53.16189187156929,
+        "worst_nearest_p75_per_1000": 53.23708549515001,
+        "worst_nearest_p95_per_1000": 53.38747274231145,
+        "worst_nearest_spread_sd_per_1000": 0.15951551190244434
+      },
+      {
+        "analysis": "missing_as_mismatch",
+        "delta_vs_random_per_1000": 0.05637542294433667,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.005419087294557348,
+        "mean_nearest_mean_per_1000": 16.037836174688568,
+        "mean_nearest_p00_per_1000": 15.476214889704625,
+        "mean_nearest_p05_per_1000": 15.565080081209114,
+        "mean_nearest_p100_per_1000": 16.528925619834713,
+        "mean_nearest_p25_per_1000": 15.76331781610374,
+        "mean_nearest_p50_per_1000": 16.139285934007344,
+        "mean_nearest_p75_per_1000": 16.166629069854874,
+        "mean_nearest_p95_per_1000": 16.501582483987175,
+        "mean_nearest_spread_sd_per_1000": 0.27630060789652733,
+        "median_nearest_mean_per_1000": 7.945395042169236,
+        "median_nearest_p00_per_1000": 6.24107075719979,
+        "median_nearest_p05_per_1000": 6.24107075719979,
+        "median_nearest_p100_per_1000": 8.872847582525003,
+        "median_nearest_p25_per_1000": 6.993006993006993,
+        "median_nearest_p50_per_1000": 8.4968794646214,
+        "median_nearest_p75_per_1000": 8.4968794646214,
+        "median_nearest_p95_per_1000": 8.72246033536356,
+        "median_nearest_spread_sd_per_1000": 0.9091827210980201,
+        "relative_vs_random_percent": 0.352755131837279,
+        "sample_size": 5,
+        "strategy": "chronological",
+        "unique_stratum_subsets": 622,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 1.9887473198169294,
+        "within_discovery_mean_nearest_p00_per_1000": 0.6688274939548284,
+        "within_discovery_mean_nearest_p05_per_1000": 0.8172359615483554,
+        "within_discovery_mean_nearest_p100_per_1000": 2.843506239091978,
+        "within_discovery_mean_nearest_p25_per_1000": 1.4306576276016005,
+        "within_discovery_mean_nearest_p50_per_1000": 2.4279625298301024,
+        "within_discovery_mean_nearest_p75_per_1000": 2.511071271682477,
+        "within_discovery_mean_nearest_p95_per_1000": 2.5922012339669385,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.6599854640762882,
+        "worst_nearest_mean_per_1000": 52.99167664759062,
+        "worst_nearest_p00_per_1000": 52.78592375366569,
+        "worst_nearest_p05_per_1000": 52.78592375366569,
+        "worst_nearest_p100_per_1000": 53.38747274231145,
+        "worst_nearest_p25_per_1000": 52.93631100082713,
+        "worst_nearest_p50_per_1000": 52.93631100082713,
+        "worst_nearest_p75_per_1000": 53.08669824798857,
+        "worst_nearest_p95_per_1000": 53.31227911873073,
+        "worst_nearest_spread_sd_per_1000": 0.15101430464971516
+      },
+      {
+        "analysis": "missing_as_mismatch",
+        "delta_vs_random_per_1000": -0.36853018280193217,
+        "distinct_exact_eligible": 6.0,
+        "distinct_haplotype_coverage": 0.0,
+        "exact_eligible": 6.0,
+        "exact_haplotype_coverage": 0.0,
+        "exact_matches": 0.0,
+        "mcse_per_1000": 0.0,
+        "mean_nearest_mean_per_1000": 15.6129305689423,
+        "mean_nearest_p00_per_1000": 15.6129305689423,
+        "mean_nearest_p05_per_1000": 15.6129305689423,
+        "mean_nearest_p100_per_1000": 15.6129305689423,
+        "mean_nearest_p25_per_1000": 15.6129305689423,
+        "mean_nearest_p50_per_1000": 15.6129305689423,
+        "mean_nearest_p75_per_1000": 15.6129305689423,
+        "mean_nearest_p95_per_1000": 15.6129305689423,
+        "mean_nearest_spread_sd_per_1000": 0.0,
+        "median_nearest_mean_per_1000": 6.24107075719979,
+        "median_nearest_p00_per_1000": 6.24107075719979,
+        "median_nearest_p05_per_1000": 6.24107075719979,
+        "median_nearest_p100_per_1000": 6.24107075719979,
+        "median_nearest_p25_per_1000": 6.24107075719979,
+        "median_nearest_p50_per_1000": 6.24107075719979,
+        "median_nearest_p75_per_1000": 6.24107075719979,
+        "median_nearest_p95_per_1000": 6.24107075719979,
+        "median_nearest_spread_sd_per_1000": 0.0,
+        "relative_vs_random_percent": -2.30598559497579,
+        "sample_size": 5,
+        "strategy": "metadata_maximin",
+        "unique_stratum_subsets": 1,
+        "valid_comparison_coverage": 1.0,
+        "valid_targets": 11.0,
+        "within_discovery_mean_nearest_mean_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p00_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p05_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p100_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p25_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p50_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p75_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_p95_per_1000": 1.5157451490218894,
+        "within_discovery_mean_nearest_spread_sd_per_1000": 0.0,
+        "worst_nearest_mean_per_1000": 53.01150462440785,
+        "worst_nearest_p00_per_1000": 53.01150462440785,
+        "worst_nearest_p05_per_1000": 53.01150462440785,
+        "worst_nearest_p100_per_1000": 53.01150462440785,
+        "worst_nearest_p25_per_1000": 53.01150462440785,
+        "worst_nearest_p50_per_1000": 53.01150462440785,
+        "worst_nearest_p75_per_1000": 53.01150462440785,
+        "worst_nearest_p95_per_1000": 53.01150462440785,
+        "worst_nearest_spread_sd_per_1000": 0.0
+      }
+    ],
+    "units": "Mismatch counts per 1,000 callable core sites unless indicated otherwise"
+  },
+  "master_seed": 20261204,
+  "results": {
+    "alternate_geography_weights": {
+      "0.25": {
+        "mean_nearest": 0.004221111321635813,
+        "selected": [
+          "10264",
+          "L286",
+          "Oimyakon",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "0.75": {
+        "mean_nearest": 0.0042279471055976965,
+        "selected": [
+          "10264",
+          "GM8",
+          "L158",
+          "L286",
+          "SP2411"
+        ]
+      }
+    },
+    "alternate_maximin_starts": {
+      "10235": {
+        "mean_nearest": 0.004408969119451165,
+        "selected": [
+          "10235",
+          "GM8",
+          "L286",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "10236": {
+        "mean_nearest": 0.0044019360782234776,
+        "selected": [
+          "10236",
+          "GM8",
+          "L286",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "10244": {
+        "mean_nearest": 0.004421628065918629,
+        "selected": [
+          "10244",
+          "L164",
+          "L286",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "10247": {
+        "mean_nearest": 0.004290365456149048,
+        "selected": [
+          "10247",
+          "GM8",
+          "L158",
+          "L286",
+          "SP2411"
+        ]
+      },
+      "10261": {
+        "mean_nearest": 0.004290310833983528,
+        "selected": [
+          "10261",
+          "L164",
+          "L286",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "10643": {
+        "mean_nearest": 0.004394870238731087,
+        "selected": [
+          "10643",
+          "GM8",
+          "L286",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "10659": {
+        "mean_nearest": 0.0041659014456771355,
+        "selected": [
+          "10659",
+          "L164",
+          "L286",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "10703": {
+        "mean_nearest": 0.004117085382155811,
+        "selected": [
+          "10703",
+          "L082",
+          "L286",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "10717": {
+        "mean_nearest": 0.004685529438576114,
+        "selected": [
+          "10717",
+          "L082",
+          "L286",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "10719": {
+        "mean_nearest": 0.004151136325593166,
+        "selected": [
+          "10719",
+          "GM8",
+          "L164",
+          "L286",
+          "SP2411"
+        ]
+      },
+      "11028": {
+        "mean_nearest": 0.004221056699470293,
+        "selected": [
+          "11028",
+          "L082",
+          "L286",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "GM13": {
+        "mean_nearest": 0.004449714506289838,
+        "selected": [
+          "GM13",
+          "L082",
+          "L286",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "GM15": {
+        "mean_nearest": 0.0044702939178423145,
+        "selected": [
+          "GM15",
+          "GM8",
+          "L200s",
+          "L286",
+          "SP2411"
+        ]
+      },
+      "GM18": {
+        "mean_nearest": 0.004435884942502389,
+        "selected": [
+          "10643",
+          "GM18",
+          "L286",
+          "Oimyakon",
+          "SP2308"
+        ]
+      },
+      "GM19": {
+        "mean_nearest": 0.0042008629314123505,
+        "selected": [
+          "GM19",
+          "GM8",
+          "L286",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "GM2": {
+        "mean_nearest": 0.004284425967081563,
+        "selected": [
+          "GM2",
+          "GM8",
+          "L286",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "GM3": {
+        "mean_nearest": 0.004394870238731087,
+        "selected": [
+          "GM3",
+          "GM8",
+          "L158",
+          "L286",
+          "SP2308"
+        ]
+      },
+      "GM4": {
+        "mean_nearest": 0.0042008629314123505,
+        "selected": [
+          "GM4",
+          "GM8",
+          "L286",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "GM8": {
+        "mean_nearest": 0.004429476471336816,
+        "selected": [
+          "GM8",
+          "L082",
+          "L200s",
+          "SP2014",
+          "SP2411"
+        ]
+      },
+      "Gilbert2007-GM26": {
+        "mean_nearest": 0.004347447063794212,
+        "selected": [
+          "GM8",
+          "Gilbert2007-GM26",
+          "L286",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "L082": {
+        "mean_nearest": 0.004477326959070002,
+        "selected": [
+          "GM8",
+          "L082",
+          "L200s",
+          "L286",
+          "SP2411"
+        ]
+      },
+      "L158": {
+        "mean_nearest": 0.004621303137472567,
+        "selected": [
+          "L158",
+          "L200s",
+          "L286",
+          "Oimyakon",
+          "SP2411"
+        ]
+      },
+      "L164": {
+        "mean_nearest": 0.004477326959070002,
+        "selected": [
+          "GM8",
+          "L164",
+          "L200s",
+          "L286",
+          "SP2411"
+        ]
+      },
+      "L200s": {
+        "mean_nearest": 0.004477326959070002,
+        "selected": [
+          "GM8",
+          "L164",
+          "L200s",
+          "L286",
+          "SP2411"
+        ]
+      },
+      "L286": {
+        "mean_nearest": 0.004621303137472567,
+        "selected": [
+          "L158",
+          "L200s",
+          "L286",
+          "Oimyakon",
+          "SP2411"
+        ]
+      },
+      "Oimyakon": {
+        "mean_nearest": 0.004621303137472567,
+        "selected": [
+          "L082",
+          "L200s",
+          "L286",
+          "Oimyakon",
+          "SP2411"
+        ]
+      },
+      "Rogaev": {
+        "mean_nearest": 0.004602219576877943,
+        "selected": [
+          "L158",
+          "L286",
+          "Rogaev",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "SEP62": {
+        "mean_nearest": 0.004402104429357599,
+        "selected": [
+          "GM8",
+          "L200s",
+          "L286",
+          "SEP62",
+          "SP2308"
+        ]
+      },
+      "SP1021": {
+        "mean_nearest": 0.004386552851214812,
+        "selected": [
+          "GM8",
+          "L164",
+          "L286",
+          "SP1021",
+          "SP2411"
+        ]
+      },
+      "SP1022": {
+        "mean_nearest": 0.004394870238731087,
+        "selected": [
+          "10643",
+          "GM8",
+          "L286",
+          "SP1022",
+          "SP2308"
+        ]
+      },
+      "SP1349": {
+        "mean_nearest": 0.00425554920310742,
+        "selected": [
+          "GM4",
+          "L286",
+          "SP1349",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "SP1419": {
+        "mean_nearest": 0.004408969119451165,
+        "selected": [
+          "GM8",
+          "L286",
+          "SP1419",
+          "SP2308",
+          "SP2411"
+        ]
+      },
+      "SP1421": {
+        "mean_nearest": 0.004345424418474909,
+        "selected": [
+          "GM8",
+          "L158",
+          "L286",
+          "SP1421",
+          "SP2411"
+        ]
+      },
+      "SP2014": {
+        "mean_nearest": 0.004429476471336816,
+        "selected": [
+          "GM8",
+          "L158",
+          "L200s",
+          "SP2014",
+          "SP2411"
+        ]
+      },
+      "SP2308": {
+        "mean_nearest": 0.004394870238731087,
+        "selected": [
+          "10643",
+          "GM8",
+          "L286",
+          "SP1022",
+          "SP2308"
+        ]
+      },
+      "SP2411": {
+        "mean_nearest": 0.004429476471336816,
+        "selected": [
+          "GM8",
+          "L082",
+          "L200s",
+          "SP2014",
+          "SP2411"
+        ]
+      },
+      "SP2415": {
+        "mean_nearest": 0.004158671147183644,
+        "selected": [
+          "GM8",
+          "L082",
+          "L200s",
+          "SP2014",
+          "SP2415"
+        ]
+      }
+    },
+    "chronological_counts": {
+      "age_12000_20000": 7,
+      "age_20000_35000": 19,
+      "age_35000_50000": 12
+    },
+    "core_bases": 13299,
+    "full_discovery": {
+      "batches": [
+        {
+          "label": "full_discovery",
+          "mode": "deterministic",
+          "score": {
+            "max": 0.00398669335124679,
+            "mean": 0.00398669335124679,
+            "min": 0.00398669335124679,
+            "sd": 0.0
+          },
+          "seed": null,
+          "support_or_draw_count": 1,
+          "unique_subsets": 1,
+          "weight": 1.0
+        }
+      ],
+      "metrics": {
+        "distinct_exact_eligible": {
+          "max": 6,
+          "mean": 6.0,
+          "min": 6,
+          "sd": 0.0
+        },
+        "distinct_haplotype_coverage": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "sd": 0.0
+        },
+        "exact_eligible": {
+          "max": 6,
+          "mean": 6.0,
+          "min": 6,
+          "sd": 0.0
+        },
+        "exact_haplotype_coverage": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "sd": 0.0
+        },
+        "exact_matches": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "sd": 0.0
+        },
+        "mean_nearest": {
+          "max": 0.00398669335124679,
+          "mean": 0.00398669335124679,
+          "min": 0.00398669335124679,
+          "sd": 0.0
+        },
+        "median_nearest": {
+          "max": 0.004153137506607264,
+          "mean": 0.004153137506607264,
+          "min": 0.004153137506607264,
+          "sd": 0.0
+        },
+        "valid_comparison_coverage": {
+          "max": 1.0,
+          "mean": 1.0,
+          "min": 1.0,
+          "sd": 0.0
+        },
+        "valid_targets": {
+          "max": 11,
+          "mean": 11.0,
+          "min": 11,
+          "sd": 0.0
+        },
+        "within_discovery_mean_nearest": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "sd": 0.0
+        },
+        "worst_nearest": {
+          "max": 0.0062410707571997895,
+          "mean": 0.0062410707571997895,
+          "min": 0.0062410707571997895,
+          "sd": 0.0
+        }
+      },
+      "per_target_expected": {
+        "EID05": 0.004153137506607264,
+        "EID27": 0.004511617414843221,
+        "SEP06": 0.003636082314714529,
+        "SEP53": 0.00428603654410106,
+        "SEP63": 0.004436423791262501,
+        "SEP66": 0.0062410707571997895,
+        "SEP68": 0.0011279043537108053,
+        "SEP69": 0.00421084292052034,
+        "SSED28": 0.003808487486398259,
+        "SSEP25": 0.003559563360227812,
+        "SVEP05": 0.0038824604141291107
+      }
+    },
+    "geographic_counts": {
+      "longitude_0": 5,
+      "longitude_1": 21,
+      "longitude_2": 7
+    },
+    "maximin_selections": {
+      "2": [
+        "10264",
+        "L286"
+      ],
+      "3": [
+        "10264",
+        "L286",
+        "SP2411"
+      ],
+      "5": [
+        "10264",
+        "GM8",
+        "L286",
+        "SP2308",
+        "SP2411"
+      ]
+    },
+    "minimum_overlap": 12000,
+    "overlap_by_target": {
+      "EID05": 13243,
+      "EID27": 13299,
+      "SEP06": 12926,
+      "SEP53": 13299,
+      "SEP63": 13299,
+      "SEP66": 13299,
+      "SEP68": 13299,
+      "SEP69": 13299,
+      "SSED28": 12866,
+      "SSEP25": 12642,
+      "SVEP05": 13136
+    },
+    "paired_metadata_minus_comparator": {
+      "2": {
+        "chronological": {
+          "block_means": {
+            "Alaska": -0.0004646334326840584,
+            "Big Bone Lick": -0.000549638450004752,
+            "Illinois": -0.0005435181089754077,
+            "New York": -0.0005337612735873791,
+            "Yukon": -0.0018827200008702221
+          },
+          "equal_block_mean": -0.0007948542532243639,
+          "leave_one_block_out": {
+            "Alaska": -0.0009908747604625684,
+            "Big Bone Lick": -0.0010247780449396222,
+            "Illinois": -0.0009733448323978241,
+            "New York": -0.0009313378435943855,
+            "Yukon": -0.0005248724633650709
+          },
+          "paired_n": 11,
+          "per_specimen": {
+            "EID05": -0.0006326105357569844,
+            "EID27": -0.0005337612735873791,
+            "SEP06": -0.0004785817102078908,
+            "SEP53": -0.0005421161206519039,
+            "SEP63": -0.0006360229645716092,
+            "SEP66": -0.004379526502282073,
+            "SEP68": -0.00028928348627890775,
+            "SEP69": -0.000639983379089209,
+            "SSED28": -0.0006061500555352159,
+            "SSEP25": -0.000500649173827136,
+            "SVEP05": -0.0006084545077429246
+          },
+          "specimen_weighted_mean": -0.000895194519048294
+        },
+        "geographic": {
+          "block_means": {
+            "Alaska": -8.563718241137589e-05,
+            "Big Bone Lick": -0.0002513496431495262,
+            "Illinois": -0.00023668898984383568,
+            "New York": -0.00023321958805829802,
+            "Yukon": -0.0019250647145765607
+          },
+          "equal_block_mean": -0.0005463920236079194,
+          "leave_one_block_out": {
+            "Alaska": -0.0008039822934360255,
+            "Big Bone Lick": -0.0008316332595373003,
+            "Illinois": -0.000770415225117701,
+            "New York": -0.0007173895417688684,
+            "Yukon": -0.00020399010775216248
+          },
+          "paired_n": 11,
+          "per_specimen": {
+            "EID05": -0.0003320112811919804,
+            "EID27": -0.00023321958805829802,
+            "SEP06": -0.00017781314392795134,
+            "SEP53": -0.00023787443142281837,
+            "SEP63": -0.00033347775283259183,
+            "SEP66": -0.0051097051097051096,
+            "SEP68": 0.00016244209792596904,
+            "SEP69": -0.0003337164627487208,
+            "SSED28": -0.0002901704751541532,
+            "SSEP25": -0.0002260040228716071,
+            "SVEP05": -0.00029556483575972
+          },
+          "specimen_weighted_mean": -0.0006733740914315438
+        },
+        "random": {
+          "block_means": {
+            "Alaska": -0.00018151291495943482,
+            "Big Bone Lick": -0.0003207975826698101,
+            "Illinois": -0.0003128761800322642,
+            "New York": -0.0003061225472091346,
+            "Yukon": -0.0016844628060573652
+          },
+          "equal_block_mean": -0.0005611544061856018,
+          "leave_one_block_out": {
+            "Alaska": -0.0007719617859394655,
+            "Big Bone Lick": -0.0007935361444205785,
+            "Illinois": -0.0007427699492566145,
+            "New York": -0.0007004559356164925,
+            "Yukon": -0.00028216168565024536
+          },
+          "paired_n": 11,
+          "per_specimen": {
+            "EID05": -0.0004095671359806933,
+            "EID27": -0.0003061225472091346,
+            "SEP06": -0.0002545400682162978,
+            "SEP53": -0.0003139307044230646,
+            "SEP63": -0.00041073046166424827,
+            "SEP66": -0.004233090820527154,
+            "SEP68": 4.845335914945405e-05,
+            "SEP69": -0.0004114791890683237,
+            "SSED28": -0.0003677251830278578,
+            "SSEP25": -0.0002807368605585079,
+            "SVEP05": -0.0003712122918482306
+          },
+          "specimen_weighted_mean": -0.000664607445761278
+        }
+      },
+      "3": {
+        "chronological": {
+          "block_means": {
+            "Alaska": -5.959913095787998e-05,
+            "Big Bone Lick": -0.0002119149885057204,
+            "Illinois": -0.00019112929489447663,
+            "New York": -0.00018935546794784323,
+            "Yukon": -0.001517039656021434
+          },
+          "equal_block_mean": -0.00043380770766547085,
+          "leave_one_block_out": {
+            "Alaska": -0.0006398308879242511,
+            "Big Bone Lick": -0.0006552414109646074,
+            "Illinois": -0.0006106019626050074,
+            "New York": -0.0005688320785286177,
+            "Yukon": -0.0001658196606462147
+          },
+          "paired_n": 11,
+          "per_specimen": {
+            "EID05": -0.00028864637714596207,
+            "EID27": -0.00018935546794784323,
+            "SEP06": -0.00012463709663152736,
+            "SEP53": -0.0002018877385446304,
+            "SEP63": -0.00030012595995000755,
+            "SEP66": -0.0039623466309683325,
+            "SEP68": 0.00018255526564421934,
+            "SEP69": -0.0003017535275599793,
+            "SSED28": -0.00025790258574340686,
+            "SSEP25": -0.00017595464122912392,
+            "SVEP05": -0.0002576214931574259
+          },
+          "specimen_weighted_mean": -0.0005343342048394563
+        },
+        "geographic": {
+          "block_means": {
+            "Alaska": 1.5768832973136419e-06,
+            "Big Bone Lick": -0.00018721923167642533,
+            "Illinois": -0.00016801400119844235,
+            "New York": -0.00016597543479263902,
+            "Yukon": -0.001803717088129195
+          },
+          "equal_block_mean": -0.0004646697744998776,
+          "leave_one_block_out": {
+            "Alaska": -0.0007194235996229317,
+            "Big Bone Lick": -0.0007387501168728102,
+            "Illinois": -0.0006817367364016525,
+            "New York": -0.0006305683195219118,
+            "Yukon": -0.00013256342070302156
+          },
+          "paired_n": 11,
+          "per_specimen": {
+            "EID05": -0.00026011815636522995,
+            "EID27": -0.00016597543479263902,
+            "SEP06": -0.00011273070997657115,
+            "SEP53": -0.0001726743662227529,
+            "SEP63": -0.00025977552859273237,
+            "SEP66": -0.004891257579429623,
+            "SEP68": 0.00026292929518735965,
+            "SEP69": -0.00025977552859273237,
+            "SSED28": -0.0002230751103749701,
+            "SSEP25": -0.000165908218431553,
+            "SVEP05": -0.00022329729242031356
+          },
+          "specimen_weighted_mean": -0.0005883326027283416
+        },
+        "random": {
+          "block_means": {
+            "Alaska": 7.500545134953756e-05,
+            "Big Bone Lick": -0.00011599489469760165,
+            "Illinois": -0.00010194365086345553,
+            "New York": -9.845171135493703e-05,
+            "Yukon": -0.0013224034895590866
+          },
+          "equal_block_mean": -0.00031275765902510867,
+          "leave_one_block_out": {
+            "Alaska": -0.0005130593517613237,
+            "Big Bone Lick": -0.0005149423223825042,
+            "Illinois": -0.0004737373290473252,
+            "New York": -0.00043690715517979013,
+            "Yukon": -6.253909930944724e-05
+          },
+          "paired_n": 11,
+          "per_specimen": {
+            "EID05": -0.00019970132482403057,
+            "EID27": -9.845171135493703e-05,
+            "SEP06": -4.569012769538869e-05,
+            "SEP53": -0.00010981731411838919,
+            "SEP63": -0.00020322600967762235,
+            "SEP66": -0.003564283134175607,
+            "SEP68": 0.0003537637946240098,
+            "SEP69": -0.0002037528919249347,
+            "SSED28": -0.0001568489054887311,
+            "SSEP25": -8.131846448568465e-05,
+            "SVEP05": -0.00015819717403152238
+          },
+          "specimen_weighted_mean": -0.00040613847846843973
+        }
+      },
+      "5": {
+        "chronological": {
+          "block_means": {
+            "Alaska": -0.00015008079524208564,
+            "Big Bone Lick": -1.6518813424149452e-05,
+            "Illinois": 8.194906917335714e-06,
+            "New York": 1.266667933334624e-05,
+            "Yukon": -0.0014510912866086368
+          },
+          "equal_block_mean": -0.000319365861804838,
+          "leave_one_block_out": {
+            "Alaska": -0.00048597486743670457,
+            "Big Bone Lick": -0.000578047369642758,
+            "Illinois": -0.0005211472456943538,
+            "New York": -0.00046866020767478587,
+            "Yukon": -4.0082692198575246e-05
+          },
+          "paired_n": 11,
+          "per_specimen": {
+            "EID05": -9.46459452840177e-05,
+            "EID27": 1.266667933334624e-05,
+            "SEP06": 7.801616961449842e-05,
+            "SEP53": -7.806459419362755e-06,
+            "SEP63": -0.00010618290188182684,
+            "SEP66": -0.004152445012660066,
+            "SEP68": -0.00019397868860234445,
+            "SEP69": -0.00010618290188182684,
+            "SSED28": -6.260841019118616e-05,
+            "SSEP25": 2.0858429338100563e-05,
+            "SVEP05": -6.1626355779827e-05
+          },
+          "specimen_weighted_mean": -0.0004249032179467739
+        },
+        "geographic": {
+          "block_means": {
+            "Alaska": -0.0002507798206722936,
+            "Big Bone Lick": -0.0001379610044869189,
+            "Illinois": -0.00012111116326237229,
+            "New York": -0.00011432269496785587,
+            "Yukon": -0.0018730419190850437
+          },
+          "equal_block_mean": -0.0004994433204948969,
+          "leave_one_block_out": {
+            "Alaska": -0.0007099504213564987,
+            "Big Bone Lick": -0.0008096538025115399,
+            "Illinois": -0.0007387656785587034,
+            "New York": -0.000677679073858522,
+            "Yukon": -0.00015899845953724304
+          },
+          "paired_n": 11,
+          "per_specimen": {
+            "EID05": -0.00019706657175508607,
+            "EID27": -0.00011432269496785587,
+            "SEP06": -7.664435948514505e-05,
+            "SEP53": -0.000124032382096898,
+            "SEP63": -0.00019668836873137918,
+            "SEP66": -0.005225370816768666,
+            "SEP68": -0.000304871272613208,
+            "SEP69": -0.00019668836873137918,
+            "SSED28": -0.0001682858048472841,
+            "SSEP25": -0.00012156482651657459,
+            "SVEP05": -0.00016557796703959952
+          },
+          "specimen_weighted_mean": -0.0006264648575957341
+        },
+        "random": {
+          "block_means": {
+            "Alaska": -0.00012344098365603732,
+            "Big Bone Lick": -1.3986994319309734e-05,
+            "Illinois": 5.69894474775675e-07,
+            "New York": 9.258073774202728e-06,
+            "Yukon": -0.0012585004006724877
+          },
+          "equal_block_mean": -0.00027722008207977126,
+          "leave_one_block_out": {
+            "Alaska": -0.0004230071469168487,
+            "Big Bone Lick": -0.0005014981633257229,
+            "Illinois": -0.0004505651198348072,
+            "New York": -0.00040632043633379163,
+            "Yukon": -3.480563594328122e-05
+          },
+          "paired_n": 11,
+          "per_specimen": {
+            "EID05": -9.259429330410202e-05,
+            "EID27": 9.258073774202728e-06,
+            "SEP06": 5.699649827763716e-05,
+            "SEP53": -1.0311838268827443e-05,
+            "SEP63": -9.416138448396522e-05,
+            "SEP66": -0.003588745524229396,
+            "SEP68": -0.00015257004504316352,
+            "SEP69": -9.431192226891112e-05,
+            "SSED28": -5.492823773563683e-05,
+            "SSEP25": 2.3279093046535068e-05,
+            "SVEP05": -5.585670932808581e-05
+          },
+          "specimen_weighted_mean": -0.0003685405717785193
+        }
+      }
+    },
+    "primary_maximin_start": "10264",
+    "sensitivity_at_primary_size": {
+      "missing_as_mismatch": {
+        "paired_to_random": {
+          "block_means": {
+            "Alaska": -0.00012344098365603732,
+            "Big Bone Lick": -1.3774207322592795e-05,
+            "Illinois": 1.1290333870941915e-07,
+            "New York": 9.258073774202728e-06,
+            "Yukon": -0.0012583704339976746
+          },
+          "equal_block_mean": -0.0002772429295726785,
+          "leave_one_block_out": {
+            "Alaska": -0.00042299444927879786,
+            "Big Bone Lick": -0.0005015636736066845,
+            "Illinois": -0.00045045086861096383,
+            "New York": -0.00040630900845954577,
+            "Yukon": -3.484008860352893e-05
+          },
+          "paired_n": 11,
+          "per_specimen": {
+            "EID05": -9.220439327966255e-05,
+            "EID27": 9.258073774202728e-06,
+            "SEP06": 5.539790486026874e-05,
+            "SEP53": -1.0311838268827443e-05,
+            "SEP63": -9.416138448396522e-05,
+            "SEP66": -0.003588745524229396,
+            "SEP68": -0.00015257004504316352,
+            "SEP69": -9.431192226891112e-05,
+            "SSED28": -5.313983808607342e-05,
+            "SSEP25": 2.2129054387122482e-05,
+            "SVEP05": -5.5172098182849905e-05
+          },
+          "specimen_weighted_mean": -0.00036853018280193233
+        },
+        "strategies": {
+          "chronological": {
+            "batches": [
+              {
+                "label": "age_12000_20000",
+                "mode": "exact",
+                "score": {
+                  "max": 0.01652892561983471,
+                  "mean": 0.016264934153497203,
+                  "min": 0.016166629069854877,
+                  "sd": 0.0001555436996148622
+                },
+                "seed": null,
+                "support_or_draw_count": 21,
+                "unique_subsets": 21,
+                "weight": 0.3333333333333333
+              },
+              {
+                "label": "age_20000_35000",
+                "mode": "monte_carlo",
+                "score": {
+                  "max": 0.016460567780215873,
+                  "mean": 0.016065221343813718,
+                  "min": 0.015476214889704626,
+                  "sd": 0.00023666985098988718
+                },
+                "seed": 2512718083513859915,
+                "support_or_draw_count": 333,
+                "unique_subsets": 332,
+                "weight": 0.3333333333333333
+              },
+              {
+                "label": "age_35000_50000",
+                "mode": "monte_carlo",
+                "score": {
+                  "max": 0.01620764377362618,
+                  "mean": 0.015783353026754786,
+                  "min": 0.015551408513285347,
+                  "sd": 0.00017814181110915758
+                },
+                "seed": 15076445097610953452,
+                "support_or_draw_count": 333,
+                "unique_subsets": 269,
+                "weight": 0.3333333333333333
+              }
+            ],
+            "metrics": {
+              "distinct_exact_eligible": {
+                "max": 6,
+                "mean": 6.0,
+                "min": 6,
+                "sd": 0.0
+              },
+              "distinct_haplotype_coverage": {
+                "max": 0.0,
+                "mean": 0.0,
+                "min": 0.0,
+                "sd": 0.0
+              },
+              "exact_eligible": {
+                "max": 6,
+                "mean": 6.0,
+                "min": 6,
+                "sd": 0.0
+              },
+              "exact_haplotype_coverage": {
+                "max": 0.0,
+                "mean": 0.0,
+                "min": 0.0,
+                "sd": 0.0
+              },
+              "exact_matches": {
+                "max": 0,
+                "mean": 0.0,
+                "min": 0,
+                "sd": 0.0
+              },
+              "mean_nearest": {
+                "max": 0.01652892561983471,
+                "mean": 0.01603783617468857,
+                "min": 0.015476214889704626,
+                "sd": 0.00027630060789652765
+              },
+              "median_nearest": {
+                "max": 0.008872847582525002,
+                "mean": 0.007945395042169236,
+                "min": 0.0062410707571997895,
+                "sd": 0.0009091827210980202
+              },
+              "valid_comparison_coverage": {
+                "max": 1.0,
+                "mean": 1.0,
+                "min": 1.0,
+                "sd": 0.0
+              },
+              "valid_targets": {
+                "max": 11,
+                "mean": 11.0,
+                "min": 11,
+                "sd": 0.0
+              },
+              "within_discovery_mean_nearest": {
+                "max": 0.0028435062390919775,
+                "mean": 0.0019887473198169294,
+                "min": 0.0006688274939548284,
+                "sd": 0.0006599854640762882
+              },
+              "worst_nearest": {
+                "max": 0.053387472742311454,
+                "mean": 0.05299167664759062,
+                "min": 0.05278592375366569,
+                "sd": 0.00015101430464971533
+              }
+            },
+            "per_target_expected": {
+              "EID05": 0.008515933247116043,
+              "EID27": 0.004724531606252036,
+              "SEP06": 0.03173107474182743,
+              "SEP53": 0.004444230250681864,
+              "SEP63": 0.004617800316725048,
+              "SEP66": 0.010393515769859855,
+              "SEP68": 0.001998625654539633,
+              "SEP69": 0.004392219445982887,
+              "SSED28": 0.036379090142531004,
+              "SSEP25": 0.05299167664759062,
+              "SVEP05": 0.01622750009846784
+            }
+          },
+          "geographic": {
+            "batches": [
+              {
+                "label": "longitude_0",
+                "mode": "deterministic",
+                "score": {
+                  "max": 0.016330687884940083,
+                  "mean": 0.016330687884940083,
+                  "min": 0.016330687884940083,
+                  "sd": 0.0
+                },
+                "seed": null,
+                "support_or_draw_count": 1,
+                "unique_subsets": 1,
+                "weight": 0.3333333333333333
+              },
+              {
+                "label": "longitude_1",
+                "mode": "monte_carlo",
+                "score": {
+                  "max": 0.016364866804749502,
+                  "mean": 0.01609593105194278,
+                  "min": 0.015906869279303296,
+                  "sd": 8.626590822485183e-05
+                },
+                "seed": 5657711653273997195,
+                "support_or_draw_count": 333,
+                "unique_subsets": 333,
+                "weight": 0.3333333333333333
+              },
+              {
+                "label": "longitude_2",
+                "mode": "exact",
+                "score": {
+                  "max": 0.01654943297172036,
+                  "mean": 0.016287069072992825,
+                  "min": 0.016180300637778644,
+                  "sd": 0.0001267054851079046
+                },
+                "seed": null,
+                "support_or_draw_count": 21,
+                "unique_subsets": 21,
+                "weight": 0.3333333333333333
+              }
+            ],
+            "metrics": {
+              "distinct_exact_eligible": {
+                "max": 6,
+                "mean": 6.0,
+                "min": 6,
+                "sd": 0.0
+              },
+              "distinct_haplotype_coverage": {
+                "max": 0.0,
+                "mean": 0.0,
+                "min": 0.0,
+                "sd": 0.0
+              },
+              "exact_eligible": {
+                "max": 6,
+                "mean": 6.0,
+                "min": 6,
+                "sd": 0.0
+              },
+              "exact_haplotype_coverage": {
+                "max": 0.0,
+                "mean": 0.0,
+                "min": 0.0,
+                "sd": 0.0
+              },
+              "exact_matches": {
+                "max": 0,
+                "mean": 0.0,
+                "min": 0,
+                "sd": 0.0
+              },
+              "mean_nearest": {
+                "max": 0.01654943297172036,
+                "mean": 0.016237896003291896,
+                "min": 0.015906869279303296,
+                "sd": 0.0001350042695293595
+              },
+              "median_nearest": {
+                "max": 0.008872847582525002,
+                "mean": 0.00861792259641722,
+                "min": 0.00834649221745996,
+                "sd": 0.0001600600914592268
+              },
+              "valid_comparison_coverage": {
+                "max": 1.0,
+                "mean": 1.0,
+                "min": 1.0,
+                "sd": 0.0
+              },
+              "valid_targets": {
+                "max": 11,
+                "mean": 11.0,
+                "min": 11,
+                "sd": 0.0
+              },
+              "within_discovery_mean_nearest": {
+                "max": 0.0029068271852652158,
+                "mean": 0.0022185489078528128,
+                "min": 0.001395039595379154,
+                "sd": 0.00045422356340558913
+              },
+              "worst_nearest": {
+                "max": 0.053387472742311454,
+                "mean": 0.05312706387975205,
+                "min": 0.05278592375366569,
+                "sd": 0.00015951551190244382
+              }
+            },
+            "per_target_expected": {
+              "EID05": 0.00861792259641722,
+              "EID27": 0.004851520980553238,
+              "SEP06": 0.03188139747279532,
+              "SEP53": 0.004560456173359399,
+              "SEP63": 0.0047083057835746005,
+              "SEP66": 0.011466441573968455,
+              "SEP68": 0.0021095182385504965,
+              "SEP69": 0.004482724912832439,
+              "SSED28": 0.03648132680390745,
+              "SSEP25": 0.05312706387975205,
+              "SVEP05": 0.0163301776205002
+            }
+          },
+          "metadata_maximin": {
+            "batches": [
+              {
+                "label": "medoid",
+                "mode": "deterministic",
+                "score": {
+                  "max": 0.0156129305689423,
+                  "mean": 0.0156129305689423,
+                  "min": 0.0156129305689423,
+                  "sd": 0.0
+                },
+                "seed": null,
+                "support_or_draw_count": 1,
+                "unique_subsets": 1,
+                "weight": 1.0
+              }
+            ],
+            "metrics": {
+              "distinct_exact_eligible": {
+                "max": 6,
+                "mean": 6.0,
+                "min": 6,
+                "sd": 0.0
+              },
+              "distinct_haplotype_coverage": {
+                "max": 0.0,
+                "mean": 0.0,
+                "min": 0.0,
+                "sd": 0.0
+              },
+              "exact_eligible": {
+                "max": 6,
+                "mean": 6.0,
+                "min": 6,
+                "sd": 0.0
+              },
+              "exact_haplotype_coverage": {
+                "max": 0.0,
+                "mean": 0.0,
+                "min": 0.0,
+                "sd": 0.0
+              },
+              "exact_matches": {
+                "max": 0,
+                "mean": 0.0,
+                "min": 0,
+                "sd": 0.0
+              },
+              "mean_nearest": {
+                "max": 0.0156129305689423,
+                "mean": 0.0156129305689423,
+                "min": 0.0156129305689423,
+                "sd": 0.0
+              },
+              "median_nearest": {
+                "max": 0.0062410707571997895,
+                "mean": 0.0062410707571997895,
+                "min": 0.0062410707571997895,
+                "sd": 0.0
+              },
+              "valid_comparison_coverage": {
+                "max": 1.0,
+                "mean": 1.0,
+                "min": 1.0,
+                "sd": 0.0
+              },
+              "valid_targets": {
+                "max": 11,
+                "mean": 11.0,
+                "min": 11,
+                "sd": 0.0
+              },
+              "within_discovery_mean_nearest": {
+                "max": 0.0015157451490218892,
+                "mean": 0.0015157451490218892,
+                "min": 0.0015157451490218892,
+                "sd": 0.0
+              },
+              "worst_nearest": {
+                "max": 0.05301150462440785,
+                "mean": 0.05301150462440785,
+                "min": 0.05301150462440785,
+                "sd": 0.0
+              }
+            },
+            "per_target_expected": {
+              "EID05": 0.00842168584104068,
+              "EID27": 0.004737198285585382,
+              "SEP06": 0.03180690277464471,
+              "SEP53": 0.004436423791262501,
+              "SEP63": 0.004511617414843221,
+              "SEP66": 0.0062410707571997895,
+              "SEP68": 0.0018046469659372885,
+              "SEP69": 0.00428603654410106,
+              "SSED28": 0.03631852018948793,
+              "SSEP25": 0.05301150462440785,
+              "SVEP05": 0.016166629069854877
+            }
+          },
+          "random": {
+            "batches": [
+              {
+                "label": "all_discovery",
+                "mode": "monte_carlo",
+                "score": {
+                  "max": 0.01652208983587283,
+                  "mean": 0.015981460751744232,
+                  "min": 0.015489886457628393,
+                  "sd": 0.00023725181877134503
+                },
+                "seed": 1264401001875428534,
+                "support_or_draw_count": 999,
+                "unique_subsets": 998,
+                "weight": 1.0
+              }
+            ],
+            "metrics": {
+              "distinct_exact_eligible": {
+                "max": 6,
+                "mean": 6.0,
+                "min": 6,
+                "sd": 0.0
+              },
+              "distinct_haplotype_coverage": {
+                "max": 0.0,
+                "mean": 0.0,
+                "min": 0.0,
+                "sd": 0.0
+              },
+              "exact_eligible": {
+                "max": 6,
+                "mean": 6.0,
+                "min": 6,
+                "sd": 0.0
+              },
+              "exact_haplotype_coverage": {
+                "max": 0.0,
+                "mean": 0.0,
+                "min": 0.0,
+                "sd": 0.0
+              },
+              "exact_matches": {
+                "max": 0,
+                "mean": 0.0,
+                "min": 0,
+                "sd": 0.0
+              },
+              "mean_nearest": {
+                "max": 0.01652208983587283,
+                "mean": 0.015981460751744232,
+                "min": 0.015489886457628393,
+                "sd": 0.00023725181877134503
+              },
+              "median_nearest": {
+                "max": 0.008948041206105723,
+                "mean": 0.00782871750613686,
+                "min": 0.0062410707571997895,
+                "sd": 0.0009531505008888391
+              },
+              "valid_comparison_coverage": {
+                "max": 1.0,
+                "mean": 1.0,
+                "min": 1.0,
+                "sd": 0.0
+              },
+              "valid_targets": {
+                "max": 11,
+                "mean": 11.0,
+                "min": 11,
+                "sd": 0.0
+              },
+              "within_discovery_mean_nearest": {
+                "max": 0.002847463798227805,
+                "mean": 0.0018339542957539563,
+                "min": 0.0006154004456211587,
+                "sd": 0.0005607992930027414
+              },
+              "worst_nearest": {
+                "max": 0.05353785998947289,
+                "mean": 0.05298937557002073,
+                "min": 0.05278592375366569,
+                "sd": 0.00013565588684390356
+              }
+            },
+            "per_target_expected": {
+              "EID05": 0.008513890234320342,
+              "EID27": 0.00472794021181118,
+              "SEP06": 0.03175150486978444,
+              "SEP53": 0.004446735629531328,
+              "SEP63": 0.0046057787993271865,
+              "SEP66": 0.009829816281429185,
+              "SEP68": 0.001957217010980452,
+              "SEP69": 0.004380348466369971,
+              "SSED28": 0.036371660027574006,
+              "SSEP25": 0.05298937557002073,
+              "SVEP05": 0.016221801168037727
+            }
+          }
+        }
+      },
+      "strict_overlap": {
+        "paired_to_random": {
+          "block_means": {
+            "Alaska": -0.00012344098365603732,
+            "Big Bone Lick": -1.3986994319309734e-05,
+            "Illinois": 5.69894474775675e-07,
+            "New York": 9.258073774202728e-06,
+            "Yukon": -0.0012585004006724877
+          },
+          "equal_block_mean": -0.00027722008207977126,
+          "leave_one_block_out": {
+            "Alaska": -0.0004230071469168487,
+            "Big Bone Lick": -0.0005014981633257229,
+            "Illinois": -0.0004505651198348072,
+            "New York": -0.00040632043633379163,
+            "Yukon": -3.480563594328122e-05
+          },
+          "paired_n": 11,
+          "per_specimen": {
+            "EID05": -9.259429330410202e-05,
+            "EID27": 9.258073774202728e-06,
+            "SEP06": 5.699649827763716e-05,
+            "SEP53": -1.0311838268827443e-05,
+            "SEP63": -9.416138448396522e-05,
+            "SEP66": -0.003588745524229396,
+            "SEP68": -0.00015257004504316352,
+            "SEP69": -9.431192226891112e-05,
+            "SSED28": -5.492823773563683e-05,
+            "SSEP25": 2.3279093046535068e-05,
+            "SVEP05": -5.585670932808581e-05
+          },
+          "specimen_weighted_mean": -0.0003685405717785193
+        },
+        "strategies": {
+          "chronological": {
+            "batches": [
+              {
+                "label": "age_12000_20000",
+                "mode": "exact",
+                "score": {
+                  "max": 0.0050791476725480485,
+                  "mean": 0.004811967698210473,
+                  "min": 0.004712369648096222,
+                  "sd": 0.00015758805751790137
+                },
+                "seed": null,
+                "support_or_draw_count": 21,
+                "unique_subsets": 21,
+                "weight": 0.3333333333333333
+              },
+              {
+                "label": "age_20000_35000",
+                "mode": "monte_carlo",
+                "score": {
+                  "max": 0.005010090795300618,
+                  "mean": 0.004611938166261425,
+                  "min": 0.004021256430317376,
+                  "sd": 0.0002369736924533006
+                },
+                "seed": 2512718083513859915,
+                "support_or_draw_count": 333,
+                "unique_subsets": 332,
+                "weight": 0.3333333333333333
+              },
+              {
+                "label": "age_35000_50000",
+                "mode": "monte_carlo",
+                "score": {
+                  "max": 0.004754247848497219,
+                  "mean": 0.004329571587305002,
+                  "min": 0.00409657803027016,
+                  "sd": 0.00017858758446764737
+                },
+                "seed": 15076445097610953452,
+                "support_or_draw_count": 333,
+                "unique_subsets": 269,
+                "weight": 0.3333333333333333
+              }
+            ],
+            "metrics": {
+              "distinct_exact_eligible": {
+                "max": 6,
+                "mean": 6.0,
+                "min": 6,
+                "sd": 0.0
+              },
+              "distinct_haplotype_coverage": {
+                "max": 0.0,
+                "mean": 0.0,
+                "min": 0.0,
+                "sd": 0.0
+              },
+              "exact_eligible": {
+                "max": 6,
+                "mean": 6.0,
+                "min": 6,
+                "sd": 0.0
+              },
+              "exact_haplotype_coverage": {
+                "max": 0.0,
+                "mean": 0.0,
+                "min": 0.0,
+                "sd": 0.0
+              },
+              "exact_matches": {
+                "max": 0,
+                "mean": 0.0,
+                "min": 0,
+                "sd": 0.0
+              },
+              "mean_nearest": {
+                "max": 0.0050791476725480485,
+                "mean": 0.004584492483925634,
+                "min": 0.004021256430317376,
+                "sd": 0.0002771082545624144
+              },
+              "median_nearest": {
+                "max": 0.0046817186438118255,
+                "mean": 0.004323295042920505,
+                "min": 0.004153137506607264,
+                "sd": 0.0001250531485632823
+              },
+              "valid_comparison_coverage": {
+                "max": 1.0,
+                "mean": 1.0,
+                "min": 1.0,
+                "sd": 0.0
+              },
+              "valid_targets": {
+                "max": 11,
+                "mean": 11.0,
+                "min": 11,
+                "sd": 0.0
+              },
+              "within_discovery_mean_nearest": {
+                "max": 0.0028435062390919775,
+                "mean": 0.0019887473198169294,
+                "min": 0.0006688274939548284,
+                "sd": 0.0006599854640762882
+              },
+              "worst_nearest": {
+                "max": 0.01263252876156102,
+                "mean": 0.010393515769859855,
+                "min": 0.0062410707571997895,
+                "sd": 0.0025615851292591987
+              }
+            },
+            "per_target_expected": {
+              "EID05": 0.004323295042920505,
+              "EID27": 0.004724531606252036,
+              "SEP06": 0.003790156505613724,
+              "SEP53": 0.004444230250681864,
+              "SEP63": 0.004617800316725048,
+              "SEP66": 0.010393515769859855,
+              "SEP68": 0.001998625654539633,
+              "SEP69": 0.004392219445982887,
+              "SSED28": 0.003948820131005736,
+              "SSEP25": 0.003776009154904899,
+              "SVEP05": 0.004020213444695783
+            }
+          },
+          "geographic": {
+            "batches": [
+              {
+                "label": "longitude_0",
+                "mode": "deterministic",
+                "score": {
+                  "max": 0.004879139171765442,
+                  "mean": 0.004879139171765442,
+                  "min": 0.004879139171765442,
+                  "sd": 0.0
+                },
+                "seed": null,
+                "support_or_draw_count": 1,
+                "unique_subsets": 1,
+                "weight": 0.3333333333333333
+              },
+              {
+                "label": "longitude_1",
+                "mode": "monte_carlo",
+                "score": {
+                  "max": 0.0049146757920699915,
+                  "mean": 0.00464209206515294,
+                  "min": 0.00445203879628811,
+                  "sd": 8.702165477850378e-05
+                },
+                "seed": 5657711653273997195,
+                "support_or_draw_count": 333,
+                "unique_subsets": 333,
+                "weight": 0.3333333333333333
+              },
+              {
+                "label": "longitude_2",
+                "mode": "exact",
+                "score": {
+                  "max": 0.005100010277563185,
+                  "mean": 0.0048369311338054,
+                  "min": 0.004729823652863387,
+                  "sd": 0.00012679698540953079
+                },
+                "seed": null,
+                "support_or_draw_count": 21,
+                "unique_subsets": 21,
+                "weight": 0.3333333333333333
+              }
+            ],
+            "metrics": {
+              "distinct_exact_eligible": {
+                "max": 6,
+                "mean": 6.0,
+                "min": 6,
+                "sd": 0.0
+              },
+              "distinct_haplotype_coverage": {
+                "max": 0.0,
+                "mean": 0.0,
+                "min": 0.0,
+                "sd": 0.0
+              },
+              "exact_eligible": {
+                "max": 6,
+                "mean": 6.0,
+                "min": 6,
+                "sd": 0.0
+              },
+              "exact_haplotype_coverage": {
+                "max": 0.0,
+                "mean": 0.0,
+                "min": 0.0,
+                "sd": 0.0
+              },
+              "exact_matches": {
+                "max": 0,
+                "mean": 0.0,
+                "min": 0,
+                "sd": 0.0
+              },
+              "mean_nearest": {
+                "max": 0.005100010277563185,
+                "mean": 0.004786054123574594,
+                "min": 0.00445203879628811,
+                "sd": 0.00013617221270760015
+              },
+              "median_nearest": {
+                "max": 0.0046817186438118255,
+                "mean": 0.004425715669391574,
+                "min": 0.004153137506607264,
+                "sd": 0.00016073692942054348
+              },
+              "valid_comparison_coverage": {
+                "max": 1.0,
+                "mean": 1.0,
+                "min": 1.0,
+                "sd": 0.0
+              },
+              "valid_targets": {
+                "max": 11,
+                "mean": 11.0,
+                "min": 11,
+                "sd": 0.0
+              },
+              "within_discovery_mean_nearest": {
+                "max": 0.0029068271852652158,
+                "mean": 0.0022185489078528128,
+                "min": 0.001395039595379154,
+                "sd": 0.00045422356340558913
+              },
+              "worst_nearest": {
+                "max": 0.01263252876156102,
+                "mean": 0.011466441573968455,
+                "min": 0.009474396571170765,
+                "sd": 0.0011953701348092862
+              }
+            },
+            "per_target_expected": {
+              "EID05": 0.004425715669391574,
+              "EID27": 0.004851520980553238,
+              "SEP06": 0.003944817034713367,
+              "SEP53": 0.004560456173359399,
+              "SEP63": 0.0047083057835746005,
+              "SEP66": 0.011466441573968455,
+              "SEP68": 0.0021095182385504965,
+              "SEP69": 0.004482724912832439,
+              "SSED28": 0.004054497525661834,
+              "SSEP25": 0.003918432410759574,
+              "SVEP05": 0.004124165055955555
+            }
+          },
+          "metadata_maximin": {
+            "batches": [
+              {
+                "label": "medoid",
+                "mode": "deterministic",
+                "score": {
+                  "max": 0.00415958926597886,
+                  "mean": 0.00415958926597886,
+                  "min": 0.00415958926597886,
+                  "sd": 0.0
+                },
+                "seed": null,
+                "support_or_draw_count": 1,
+                "unique_subsets": 1,
+                "weight": 1.0
+              }
+            ],
+            "metrics": {
+              "distinct_exact_eligible": {
+                "max": 6,
+                "mean": 6.0,
+                "min": 6,
+                "sd": 0.0
+              },
+              "distinct_haplotype_coverage": {
+                "max": 0.0,
+                "mean": 0.0,
+                "min": 0.0,
+                "sd": 0.0
+              },
+              "exact_eligible": {
+                "max": 6,
+                "mean": 6.0,
+                "min": 6,
+                "sd": 0.0
+              },
+              "exact_haplotype_coverage": {
+                "max": 0.0,
+                "mean": 0.0,
+                "min": 0.0,
+                "sd": 0.0
+              },
+              "exact_matches": {
+                "max": 0,
+                "mean": 0.0,
+                "min": 0,
+                "sd": 0.0
+              },
+              "mean_nearest": {
+                "max": 0.00415958926597886,
+                "mean": 0.00415958926597886,
+                "min": 0.00415958926597886,
+                "sd": 0.0
+              },
+              "median_nearest": {
+                "max": 0.0042286490976364876,
+                "mean": 0.0042286490976364876,
+                "min": 0.0042286490976364876,
+                "sd": 0.0
+              },
+              "valid_comparison_coverage": {
+                "max": 1.0,
+                "mean": 1.0,
+                "min": 1.0,
+                "sd": 0.0
+              },
+              "valid_targets": {
+                "max": 11,
+                "mean": 11.0,
+                "min": 11,
+                "sd": 0.0
+              },
+              "within_discovery_mean_nearest": {
+                "max": 0.0015157451490218892,
+                "mean": 0.0015157451490218892,
+                "min": 0.0015157451490218892,
+                "sd": 0.0
+              },
+              "worst_nearest": {
+                "max": 0.0062410707571997895,
+                "mean": 0.0062410707571997895,
+                "min": 0.0062410707571997895,
+                "sd": 0.0
+              }
+            },
+            "per_target_expected": {
+              "EID05": 0.0042286490976364876,
+              "EID27": 0.004737198285585382,
+              "SEP06": 0.0038681726752282223,
+              "SEP53": 0.004436423791262501,
+              "SEP63": 0.004511617414843221,
+              "SEP66": 0.0062410707571997895,
+              "SEP68": 0.0018046469659372885,
+              "SEP69": 0.00428603654410106,
+              "SSED28": 0.00388621172081455,
+              "SSEP25": 0.0037968675842429997,
+              "SVEP05": 0.003958587088915956
+            }
+          },
+          "random": {
+            "batches": [
+              {
+                "label": "all_discovery",
+                "mode": "monte_carlo",
+                "score": {
+                  "max": 0.005071956635456679,
+                  "mean": 0.004528129837757379,
+                  "min": 0.004035055974613206,
+                  "sd": 0.00023769863711969115
+                },
+                "seed": 1264401001875428534,
+                "support_or_draw_count": 999,
+                "unique_subsets": 998,
+                "weight": 1.0
+              }
+            ],
+            "metrics": {
+              "distinct_exact_eligible": {
+                "max": 6,
+                "mean": 6.0,
+                "min": 6,
+                "sd": 0.0
+              },
+              "distinct_haplotype_coverage": {
+                "max": 0.0,
+                "mean": 0.0,
+                "min": 0.0,
+                "sd": 0.0
+              },
+              "exact_eligible": {
+                "max": 6,
+                "mean": 6.0,
+                "min": 6,
+                "sd": 0.0
+              },
+              "exact_haplotype_coverage": {
+                "max": 0.0,
+                "mean": 0.0,
+                "min": 0.0,
+                "sd": 0.0
+              },
+              "exact_matches": {
+                "max": 0,
+                "mean": 0.0,
+                "min": 0,
+                "sd": 0.0
+              },
+              "mean_nearest": {
+                "max": 0.005071956635456679,
+                "mean": 0.004528129837757379,
+                "min": 0.004035055974613206,
+                "sd": 0.00023769863711969115
+              },
+              "median_nearest": {
+                "max": 0.004832741825870271,
+                "mean": 0.00432124339094059,
+                "min": 0.004153137506607264,
+                "sd": 0.00013642620888214719
+              },
+              "valid_comparison_coverage": {
+                "max": 1.0,
+                "mean": 1.0,
+                "min": 1.0,
+                "sd": 0.0
+              },
+              "valid_targets": {
+                "max": 11,
+                "mean": 11.0,
+                "min": 11,
+                "sd": 0.0
+              },
+              "within_discovery_mean_nearest": {
+                "max": 0.002847463798227805,
+                "mean": 0.0018339542957539563,
+                "min": 0.0006154004456211587,
+                "sd": 0.0005607992930027414
+              },
+              "worst_nearest": {
+                "max": 0.01263252876156102,
+                "mean": 0.009829816281429185,
+                "min": 0.0062410707571997895,
+                "sd": 0.0025219444578326883
+              }
+            },
+            "per_target_expected": {
+              "EID05": 0.00432124339094059,
+              "EID27": 0.00472794021181118,
+              "SEP06": 0.003811176176950585,
+              "SEP53": 0.004446735629531328,
+              "SEP63": 0.0046057787993271865,
+              "SEP66": 0.009829816281429185,
+              "SEP68": 0.001957217010980452,
+              "SEP69": 0.004380348466369971,
+              "SSED28": 0.003941139958550187,
+              "SSEP25": 0.0037735884911964646,
+              "SVEP05": 0.0040144437982440415
+            }
+          }
+        }
+      }
+    },
+    "strategies": {
+      "2": {
+        "chronological": {
+          "batches": [
+            {
+              "label": "age_12000_20000",
+              "mode": "exact",
+              "score": {
+                "max": 0.005300778901277326,
+                "mean": 0.0050116376690247195,
+                "min": 0.004712369648096222,
+                "sd": 0.0001969700808644761
+              },
+              "seed": null,
+              "support_or_draw_count": 21,
+              "unique_subsets": 21,
+              "weight": 0.3333333333333333
+            },
+            {
+              "label": "age_20000_35000",
+              "mode": "exact",
+              "score": {
+                "max": 0.00527340685929811,
+                "mean": 0.004815218244953538,
+                "min": 0.004089614269936213,
+                "sd": 0.0001973717056719489
+              },
+              "seed": null,
+              "support_or_draw_count": 171,
+              "unique_subsets": 171,
+              "weight": 0.3333333333333333
+            },
+            {
+              "label": "age_35000_50000",
+              "mode": "exact",
+              "score": {
+                "max": 0.012484247004991676,
+                "mean": 0.005727135126930571,
+                "min": 0.004137592734041462,
+                "sd": 0.0025740283066103815
+              },
+              "seed": null,
+              "support_or_draw_count": 66,
+              "unique_subsets": 66,
+              "weight": 0.3333333333333333
+            }
+          ],
+          "metrics": {
+            "distinct_exact_eligible": {
+              "max": 6,
+              "mean": 6.000000000000001,
+              "min": 6,
+              "sd": 8.881784197001252e-16
+            },
+            "distinct_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_eligible": {
+              "max": 6,
+              "mean": 6.000000000000001,
+              "min": 6,
+              "sd": 8.881784197001252e-16
+            },
+            "exact_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_matches": {
+              "max": 0,
+              "mean": 0.0,
+              "min": 0,
+              "sd": 0.0
+            },
+            "mean_nearest": {
+              "max": 0.012484247004991676,
+              "mean": 0.005184663680302943,
+              "min": 0.004089614269936213,
+              "sd": 0.0015453238848078372
+            },
+            "median_nearest": {
+              "max": 0.012789281364190013,
+              "mean": 0.004860410743470707,
+              "min": 0.004153137506607264,
+              "sd": 0.001688331233416223
+            },
+            "valid_comparison_coverage": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "sd": 0.0
+            },
+            "valid_targets": {
+              "max": 11,
+              "mean": 11.000000000000002,
+              "min": 11,
+              "sd": 1.7763568394002505e-15
+            },
+            "within_discovery_mean_nearest": {
+              "max": 0.011878613746185903,
+              "mean": 0.003013060036019503,
+              "min": 0.0014959573533427524,
+              "sd": 0.0018798581425461189
+            },
+            "worst_nearest": {
+              "max": 0.013986013986013986,
+              "mean": 0.011650142277296676,
+              "min": 0.0062410707571997895,
+              "sd": 0.0018839325180453608
+            }
+          },
+          "per_target_expected": {
+            "EID05": 0.004861259633393472,
+            "EID27": 0.0052709595591727615,
+            "SEP06": 0.004346754385436113,
+            "SEP53": 0.004978539911914405,
+            "SEP63": 0.0051476403794148305,
+            "SEP66": 0.011372533495289066,
+            "SEP68": 0.0027706730644426795,
+            "SEP69": 0.004926019923190269,
+            "SSED28": 0.004492361776349766,
+            "SSEP25": 0.004297516758070136,
+            "SVEP05": 0.00456704159665888
+          }
+        },
+        "geographic": {
+          "batches": [
+            {
+              "label": "longitude_0",
+              "mode": "exact",
+              "score": {
+                "max": 0.0051408227185757265,
+                "mean": 0.004987332953388511,
+                "min": 0.004879139171765442,
+                "sd": 9.263418711964505e-05
+              },
+              "seed": null,
+              "support_or_draw_count": 10,
+              "unique_subsets": 10,
+              "weight": 0.3333333333333333
+            },
+            {
+              "label": "longitude_1",
+              "mode": "exact",
+              "score": {
+                "max": 0.012484247004991676,
+                "mean": 0.004826568372487824,
+                "min": 0.004527104443496768,
+                "sd": 0.0005467918209000904
+              },
+              "seed": null,
+              "support_or_draw_count": 210,
+              "unique_subsets": 210,
+              "weight": 0.3333333333333333
+            },
+            {
+              "label": "longitude_2",
+              "mode": "exact",
+              "score": {
+                "max": 0.005356698170135038,
+                "mean": 0.005074628432182245,
+                "min": 0.004729823652863387,
+                "sd": 0.00014741179767991373
+              },
+              "seed": null,
+              "support_or_draw_count": 21,
+              "unique_subsets": 21,
+              "weight": 0.3333333333333333
+            }
+          ],
+          "metrics": {
+            "distinct_exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "distinct_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "exact_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_matches": {
+              "max": 0,
+              "mean": 0.0,
+              "min": 0,
+              "sd": 0.0
+            },
+            "mean_nearest": {
+              "max": 0.012484247004991676,
+              "mean": 0.004962843252686193,
+              "min": 0.004527104443496768,
+              "sd": 0.00034687132142929286
+            },
+            "median_nearest": {
+              "max": 0.012534924110851015,
+              "mean": 0.004560660378828468,
+              "min": 0.004153137506607264,
+              "sd": 0.00037751952199474917
+            },
+            "valid_comparison_coverage": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "sd": 0.0
+            },
+            "valid_targets": {
+              "max": 11,
+              "mean": 11.0,
+              "min": 11,
+              "sd": 0.0
+            },
+            "within_discovery_mean_nearest": {
+              "max": 0.011878613746185903,
+              "mean": 0.0027235325197973756,
+              "min": 0.0016404082618004519,
+              "sd": 0.0004921390992891244
+            },
+            "worst_nearest": {
+              "max": 0.013685239491691105,
+              "mean": 0.012106889526244365,
+              "min": 0.009474396571170765,
+              "sd": 0.0009289445075750272
+            }
+          },
+          "per_target_expected": {
+            "EID05": 0.004560660378828468,
+            "EID27": 0.00497041787364368,
+            "SEP06": 0.004045985819156174,
+            "SEP53": 0.004674298222685319,
+            "SEP63": 0.004845095167675813,
+            "SEP66": 0.012102712102712103,
+            "SEP68": 0.0023189474802378027,
+            "SEP69": 0.004619753006849781,
+            "SSED28": 0.004176382195968703,
+            "SSEP25": 0.004022871607114607,
+            "SVEP05": 0.004254151924675676
+          }
+        },
+        "metadata_maximin": {
+          "batches": [
+            {
+              "label": "medoid",
+              "mode": "deterministic",
+              "score": {
+                "max": 0.004289469161254649,
+                "mean": 0.004289469161254649,
+                "min": 0.004289469161254649,
+                "sd": 0.0
+              },
+              "seed": null,
+              "support_or_draw_count": 1,
+              "unique_subsets": 1,
+              "weight": 1.0
+            }
+          ],
+          "metrics": {
+            "distinct_exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "distinct_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "exact_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_matches": {
+              "max": 0,
+              "mean": 0.0,
+              "min": 0,
+              "sd": 0.0
+            },
+            "mean_nearest": {
+              "max": 0.004289469161254649,
+              "mean": 0.004289469161254649,
+              "min": 0.004289469161254649,
+              "sd": 0.0
+            },
+            "median_nearest": {
+              "max": 0.0042286490976364876,
+              "mean": 0.0042286490976364876,
+              "min": 0.0042286490976364876,
+              "sd": 0.0
+            },
+            "valid_comparison_coverage": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "sd": 0.0
+            },
+            "valid_targets": {
+              "max": 11,
+              "mean": 11.0,
+              "min": 11,
+              "sd": 0.0
+            },
+            "within_discovery_mean_nearest": {
+              "max": 0.0020282490571115358,
+              "mean": 0.0020282490571115358,
+              "min": 0.0020282490571115358,
+              "sd": 0.0
+            },
+            "worst_nearest": {
+              "max": 0.006993006993006993,
+              "mean": 0.006993006993006993,
+              "min": 0.006993006993006993,
+              "sd": 0.0
+            }
+          },
+          "per_target_expected": {
+            "EID05": 0.0042286490976364876,
+            "EID27": 0.004737198285585382,
+            "SEP06": 0.0038681726752282223,
+            "SEP53": 0.004436423791262501,
+            "SEP63": 0.004511617414843221,
+            "SEP66": 0.006993006993006993,
+            "SEP68": 0.0024813895781637717,
+            "SEP69": 0.00428603654410106,
+            "SSED28": 0.00388621172081455,
+            "SSEP25": 0.0037968675842429997,
+            "SVEP05": 0.003958587088915956
+          }
+        },
+        "random": {
+          "batches": [
+            {
+              "label": "all_discovery",
+              "mode": "exact",
+              "score": {
+                "max": 0.012484247004991676,
+                "mean": 0.004954076607015928,
+                "min": 0.004089614269936213,
+                "sd": 0.001023971849042493
+              },
+              "seed": null,
+              "support_or_draw_count": 703,
+              "unique_subsets": 703,
+              "weight": 1.0
+            }
+          ],
+          "metrics": {
+            "distinct_exact_eligible": {
+              "max": 6,
+              "mean": 6.000000000000001,
+              "min": 6,
+              "sd": 8.881784197001252e-16
+            },
+            "distinct_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_eligible": {
+              "max": 6,
+              "mean": 6.000000000000001,
+              "min": 6,
+              "sd": 8.881784197001252e-16
+            },
+            "exact_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_matches": {
+              "max": 0,
+              "mean": 0.0,
+              "min": 0,
+              "sd": 0.0
+            },
+            "mean_nearest": {
+              "max": 0.012484247004991676,
+              "mean": 0.004954076607015928,
+              "min": 0.004089614269936213,
+              "sd": 0.001023971849042493
+            },
+            "median_nearest": {
+              "max": 0.012789281364190013,
+              "mean": 0.004637677799295611,
+              "min": 0.004153137506607264,
+              "sd": 0.0011228643564660501
+            },
+            "valid_comparison_coverage": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "sd": 0.0
+            },
+            "valid_targets": {
+              "max": 11,
+              "mean": 11.0,
+              "min": 11,
+              "sd": 0.0
+            },
+            "within_discovery_mean_nearest": {
+              "max": 0.011878613746185903,
+              "mean": 0.0027112601502736434,
+              "min": 0.0014959573533427524,
+              "sd": 0.001281377633765996
+            },
+            "worst_nearest": {
+              "max": 0.013986013986013986,
+              "mean": 0.011352846666938348,
+              "min": 0.0062410707571997895,
+              "sd": 0.0020355288775275116
+            }
+          },
+          "per_target_expected": {
+            "EID05": 0.004638216233617181,
+            "EID27": 0.005043320832794517,
+            "SEP06": 0.00412271274344452,
+            "SEP53": 0.0047503544956855655,
+            "SEP63": 0.0049223478765074696,
+            "SEP66": 0.011226097813534147,
+            "SEP68": 0.0024329362190143177,
+            "SEP69": 0.004697515733169384,
+            "SSED28": 0.004253936903842408,
+            "SSEP25": 0.0040776044448015076,
+            "SVEP05": 0.004329799380764186
+          }
+        }
+      },
+      "3": {
+        "chronological": {
+          "batches": [
+            {
+              "label": "age_12000_20000",
+              "mode": "exact",
+              "score": {
+                "max": 0.005210234848952644,
+                "mean": 0.0049303555315913135,
+                "min": 0.004712369648096222,
+                "sd": 0.00019074893301217874
+              },
+              "seed": null,
+              "support_or_draw_count": 35,
+              "unique_subsets": 35,
+              "weight": 0.3333333333333333
+            },
+            {
+              "label": "age_20000_35000",
+              "mode": "monte_carlo",
+              "score": {
+                "max": 0.0050791476725480485,
+                "mean": 0.0047238397923422245,
+                "min": 0.004089614269936213,
+                "sd": 0.00021122268384105388
+              },
+              "seed": 15731673633829303497,
+              "support_or_draw_count": 333,
+              "unique_subsets": 263,
+              "weight": 0.3333333333333333
+            },
+            {
+              "label": "age_35000_50000",
+              "mode": "exact",
+              "score": {
+                "max": 0.012115114671049958,
+                "mean": 0.004817214774348778,
+                "min": 0.00409657803027016,
+                "sd": 0.0014734514765242688
+              },
+              "seed": null,
+              "support_or_draw_count": 220,
+              "unique_subsets": 220,
+              "weight": 0.3333333333333333
+            }
+          ],
+          "metrics": {
+            "distinct_exact_eligible": {
+              "max": 6,
+              "mean": 6.000000000000001,
+              "min": 6,
+              "sd": 8.881784197001252e-16
+            },
+            "distinct_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_eligible": {
+              "max": 6,
+              "mean": 6.000000000000001,
+              "min": 6,
+              "sd": 8.881784197001252e-16
+            },
+            "exact_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_matches": {
+              "max": 0,
+              "mean": 0.0,
+              "min": 0,
+              "sd": 0.0
+            },
+            "mean_nearest": {
+              "max": 0.012115114671049958,
+              "mean": 0.004823803366094106,
+              "min": 0.004089614269936213,
+              "sd": 0.0008705264539109709
+            },
+            "median_nearest": {
+              "max": 0.012560901339829476,
+              "mean": 0.004517155809476833,
+              "min": 0.004153137506607264,
+              "sd": 0.0009282516186370998
+            },
+            "valid_comparison_coverage": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "sd": 0.0
+            },
+            "valid_targets": {
+              "max": 11,
+              "mean": 11.0,
+              "min": 11,
+              "sd": 0.0
+            },
+            "within_discovery_mean_nearest": {
+              "max": 0.011063356564205462,
+              "mean": 0.002442594553002538,
+              "min": 0.00087857812815368,
+              "sd": 0.0011198802382612312
+            },
+            "worst_nearest": {
+              "max": 0.013685239491691105,
+              "mean": 0.011045813831737587,
+              "min": 0.0062410707571997895,
+              "sd": 0.002260370962358576
+            }
+          },
+          "per_target_expected": {
+            "EID05": 0.00451729547478245,
+            "EID27": 0.004926553753533226,
+            "SEP06": 0.00399280977185975,
+            "SEP53": 0.004638311529807131,
+            "SEP63": 0.004811743374793229,
+            "SEP66": 0.010955353623975326,
+            "SEP68": 0.0022988343125195524,
+            "SEP69": 0.0045877900716610395,
+            "SSED28": 0.004144114306557957,
+            "SSEP25": 0.003972822225472124,
+            "SVEP05": 0.004216208582073382
+          }
+        },
+        "geographic": {
+          "batches": [
+            {
+              "label": "longitude_0",
+              "mode": "exact",
+              "score": {
+                "max": 0.005078989676684367,
+                "mean": 0.004940460444506453,
+                "min": 0.004879139171765442,
+                "sd": 7.343187751732303e-05
+              },
+              "seed": null,
+              "support_or_draw_count": 10,
+              "unique_subsets": 10,
+              "weight": 0.3333333333333333
+            },
+            {
+              "label": "longitude_1",
+              "mode": "monte_carlo",
+              "score": {
+                "max": 0.005051588728573468,
+                "mean": 0.0047227176472872555,
+                "min": 0.004492541364426182,
+                "sd": 0.00010242702266376324
+              },
+              "seed": 5198128864703206095,
+              "support_or_draw_count": 333,
+              "unique_subsets": 291,
+              "weight": 0.3333333333333333
+            },
+            {
+              "label": "longitude_2",
+              "mode": "exact",
+              "score": {
+                "max": 0.005203768565523706,
+                "mean": 0.004970227200155266,
+                "min": 0.004729823652863387,
+                "sd": 0.00014360914181461368
+              },
+              "seed": null,
+              "support_or_draw_count": 35,
+              "unique_subsets": 35,
+              "weight": 0.3333333333333333
+            }
+          ],
+          "metrics": {
+            "distinct_exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "distinct_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "exact_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_matches": {
+              "max": 0,
+              "mean": 0.0,
+              "min": 0,
+              "sd": 0.0
+            },
+            "mean_nearest": {
+              "max": 0.005203768565523706,
+              "mean": 0.004877801763982992,
+              "min": 0.004492541364426182,
+              "sd": 0.00015602005850539968
+            },
+            "median_nearest": {
+              "max": 0.004832741825870271,
+              "mean": 0.0044887672540017175,
+              "min": 0.004153137506607264,
+              "sd": 0.00017944913371732707
+            },
+            "valid_comparison_coverage": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "sd": 0.0
+            },
+            "valid_targets": {
+              "max": 11,
+              "mean": 11.0,
+              "min": 11,
+              "sd": 0.0
+            },
+            "within_discovery_mean_nearest": {
+              "max": 0.003152195851686514,
+              "mean": 0.0025136671712789427,
+              "min": 0.001505851251182321,
+              "sd": 0.0003876125094141317
+            },
+            "worst_nearest": {
+              "max": 0.01278291600872246,
+              "mean": 0.011884264572436616,
+              "min": 0.009474396571170765,
+              "sd": 0.0010562832520426405
+            }
+          },
+          "per_target_expected": {
+            "EID05": 0.0044887672540017175,
+            "EID27": 0.004903173720378021,
+            "SEP06": 0.0039809033852047935,
+            "SEP53": 0.004609098157485254,
+            "SEP63": 0.004771392943435954,
+            "SEP66": 0.011884264572436616,
+            "SEP68": 0.002218460282976412,
+            "SEP69": 0.004545812072693793,
+            "SSED28": 0.00410928683118952,
+            "SSEP25": 0.003962775802674553,
+            "SVEP05": 0.004181884381336269
+          }
+        },
+        "metadata_maximin": {
+          "batches": [
+            {
+              "label": "medoid",
+              "mode": "deterministic",
+              "score": {
+                "max": 0.004289469161254649,
+                "mean": 0.004289469161254649,
+                "min": 0.004289469161254649,
+                "sd": 0.0
+              },
+              "seed": null,
+              "support_or_draw_count": 1,
+              "unique_subsets": 1,
+              "weight": 1.0
+            }
+          ],
+          "metrics": {
+            "distinct_exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "distinct_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "exact_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_matches": {
+              "max": 0,
+              "mean": 0.0,
+              "min": 0,
+              "sd": 0.0
+            },
+            "mean_nearest": {
+              "max": 0.004289469161254649,
+              "mean": 0.004289469161254649,
+              "min": 0.004289469161254649,
+              "sd": 0.0
+            },
+            "median_nearest": {
+              "max": 0.0042286490976364876,
+              "mean": 0.0042286490976364876,
+              "min": 0.0042286490976364876,
+              "sd": 0.0
+            },
+            "valid_comparison_coverage": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "sd": 0.0
+            },
+            "valid_targets": {
+              "max": 11,
+              "mean": 11.0,
+              "min": 11,
+              "sd": 0.0
+            },
+            "within_discovery_mean_nearest": {
+              "max": 0.0016898777509982944,
+              "mean": 0.0016898777509982944,
+              "min": 0.0016898777509982944,
+              "sd": 0.0
+            },
+            "worst_nearest": {
+              "max": 0.006993006993006993,
+              "mean": 0.006993006993006993,
+              "min": 0.006993006993006993,
+              "sd": 0.0
+            }
+          },
+          "per_target_expected": {
+            "EID05": 0.0042286490976364876,
+            "EID27": 0.004737198285585382,
+            "SEP06": 0.0038681726752282223,
+            "SEP53": 0.004436423791262501,
+            "SEP63": 0.004511617414843221,
+            "SEP66": 0.006993006993006993,
+            "SEP68": 0.0024813895781637717,
+            "SEP69": 0.00428603654410106,
+            "SSED28": 0.00388621172081455,
+            "SSEP25": 0.0037968675842429997,
+            "SVEP05": 0.003958587088915956
+          }
+        },
+        "random": {
+          "batches": [
+            {
+              "label": "all_discovery",
+              "mode": "monte_carlo",
+              "score": {
+                "max": 0.011686889058507656,
+                "mean": 0.00469560763972309,
+                "min": 0.004021256430317376,
+                "sd": 0.00044260507728492677
+              },
+              "seed": 13259054338401655832,
+              "support_or_draw_count": 999,
+              "unique_subsets": 946,
+              "weight": 1.0
+            }
+          ],
+          "metrics": {
+            "distinct_exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "distinct_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "exact_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_matches": {
+              "max": 0,
+              "mean": 0.0,
+              "min": 0,
+              "sd": 0.0
+            },
+            "mean_nearest": {
+              "max": 0.011686889058507656,
+              "mean": 0.00469560763972309,
+              "min": 0.004021256430317376,
+              "sd": 0.00044260507728492677
+            },
+            "median_nearest": {
+              "max": 0.012180267965895249,
+              "mean": 0.004428245097573954,
+              "min": 0.004153137506607264,
+              "sd": 0.00045030078296539293
+            },
+            "valid_comparison_coverage": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "sd": 0.0
+            },
+            "valid_targets": {
+              "max": 11,
+              "mean": 11.0,
+              "min": 11,
+              "sd": 0.0
+            },
+            "within_discovery_mean_nearest": {
+              "max": 0.011360173499392515,
+              "mean": 0.0022339609210011023,
+              "min": 0.0008192147411162691,
+              "sd": 0.0006734922012323858
+            },
+            "worst_nearest": {
+              "max": 0.013234077750206782,
+              "mean": 0.010577236383687997,
+              "min": 0.0062410707571997895,
+              "sd": 0.002378488007979646
+            }
+          },
+          "per_target_expected": {
+            "EID05": 0.004428350422460518,
+            "EID27": 0.004835649996940319,
+            "SEP06": 0.003913862802923611,
+            "SEP53": 0.00454624110538089,
+            "SEP63": 0.004714843424520844,
+            "SEP66": 0.0105572901271826,
+            "SEP68": 0.002127625783539762,
+            "SEP69": 0.004489789436025995,
+            "SSED28": 0.004043060626303281,
+            "SSEP25": 0.0038781860487286843,
+            "SVEP05": 0.004116784262947478
+          }
+        }
+      },
+      "5": {
+        "chronological": {
+          "batches": [
+            {
+              "label": "age_12000_20000",
+              "mode": "exact",
+              "score": {
+                "max": 0.0050791476725480485,
+                "mean": 0.004811967698210473,
+                "min": 0.004712369648096222,
+                "sd": 0.00015758805751790137
+              },
+              "seed": null,
+              "support_or_draw_count": 21,
+              "unique_subsets": 21,
+              "weight": 0.3333333333333333
+            },
+            {
+              "label": "age_20000_35000",
+              "mode": "monte_carlo",
+              "score": {
+                "max": 0.005010090795300618,
+                "mean": 0.004611938166261425,
+                "min": 0.004021256430317376,
+                "sd": 0.0002369736924533006
+              },
+              "seed": 2512718083513859915,
+              "support_or_draw_count": 333,
+              "unique_subsets": 332,
+              "weight": 0.3333333333333333
+            },
+            {
+              "label": "age_35000_50000",
+              "mode": "monte_carlo",
+              "score": {
+                "max": 0.004754247848497219,
+                "mean": 0.004329571587305002,
+                "min": 0.00409657803027016,
+                "sd": 0.00017858758446764737
+              },
+              "seed": 15076445097610953452,
+              "support_or_draw_count": 333,
+              "unique_subsets": 269,
+              "weight": 0.3333333333333333
+            }
+          ],
+          "metrics": {
+            "distinct_exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "distinct_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "exact_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_matches": {
+              "max": 0,
+              "mean": 0.0,
+              "min": 0,
+              "sd": 0.0
+            },
+            "mean_nearest": {
+              "max": 0.0050791476725480485,
+              "mean": 0.004584492483925634,
+              "min": 0.004021256430317376,
+              "sd": 0.0002771082545624144
+            },
+            "median_nearest": {
+              "max": 0.0046817186438118255,
+              "mean": 0.004323295042920505,
+              "min": 0.004153137506607264,
+              "sd": 0.0001250531485632823
+            },
+            "valid_comparison_coverage": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "sd": 0.0
+            },
+            "valid_targets": {
+              "max": 11,
+              "mean": 11.0,
+              "min": 11,
+              "sd": 0.0
+            },
+            "within_discovery_mean_nearest": {
+              "max": 0.0028435062390919775,
+              "mean": 0.0019887473198169294,
+              "min": 0.0006688274939548284,
+              "sd": 0.0006599854640762882
+            },
+            "worst_nearest": {
+              "max": 0.01263252876156102,
+              "mean": 0.010393515769859855,
+              "min": 0.0062410707571997895,
+              "sd": 0.0025615851292591987
+            }
+          },
+          "per_target_expected": {
+            "EID05": 0.004323295042920505,
+            "EID27": 0.004724531606252036,
+            "SEP06": 0.003790156505613724,
+            "SEP53": 0.004444230250681864,
+            "SEP63": 0.004617800316725048,
+            "SEP66": 0.010393515769859855,
+            "SEP68": 0.001998625654539633,
+            "SEP69": 0.004392219445982887,
+            "SSED28": 0.003948820131005736,
+            "SSEP25": 0.003776009154904899,
+            "SVEP05": 0.004020213444695783
+          }
+        },
+        "geographic": {
+          "batches": [
+            {
+              "label": "longitude_0",
+              "mode": "deterministic",
+              "score": {
+                "max": 0.004879139171765442,
+                "mean": 0.004879139171765442,
+                "min": 0.004879139171765442,
+                "sd": 0.0
+              },
+              "seed": null,
+              "support_or_draw_count": 1,
+              "unique_subsets": 1,
+              "weight": 0.3333333333333333
+            },
+            {
+              "label": "longitude_1",
+              "mode": "monte_carlo",
+              "score": {
+                "max": 0.0049146757920699915,
+                "mean": 0.00464209206515294,
+                "min": 0.00445203879628811,
+                "sd": 8.702165477850378e-05
+              },
+              "seed": 5657711653273997195,
+              "support_or_draw_count": 333,
+              "unique_subsets": 333,
+              "weight": 0.3333333333333333
+            },
+            {
+              "label": "longitude_2",
+              "mode": "exact",
+              "score": {
+                "max": 0.005100010277563185,
+                "mean": 0.0048369311338054,
+                "min": 0.004729823652863387,
+                "sd": 0.00012679698540953079
+              },
+              "seed": null,
+              "support_or_draw_count": 21,
+              "unique_subsets": 21,
+              "weight": 0.3333333333333333
+            }
+          ],
+          "metrics": {
+            "distinct_exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "distinct_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "exact_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_matches": {
+              "max": 0,
+              "mean": 0.0,
+              "min": 0,
+              "sd": 0.0
+            },
+            "mean_nearest": {
+              "max": 0.005100010277563185,
+              "mean": 0.004786054123574594,
+              "min": 0.00445203879628811,
+              "sd": 0.00013617221270760015
+            },
+            "median_nearest": {
+              "max": 0.0046817186438118255,
+              "mean": 0.004425715669391574,
+              "min": 0.004153137506607264,
+              "sd": 0.00016073692942054348
+            },
+            "valid_comparison_coverage": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "sd": 0.0
+            },
+            "valid_targets": {
+              "max": 11,
+              "mean": 11.0,
+              "min": 11,
+              "sd": 0.0
+            },
+            "within_discovery_mean_nearest": {
+              "max": 0.0029068271852652158,
+              "mean": 0.0022185489078528128,
+              "min": 0.001395039595379154,
+              "sd": 0.00045422356340558913
+            },
+            "worst_nearest": {
+              "max": 0.01263252876156102,
+              "mean": 0.011466441573968455,
+              "min": 0.009474396571170765,
+              "sd": 0.0011953701348092862
+            }
+          },
+          "per_target_expected": {
+            "EID05": 0.004425715669391574,
+            "EID27": 0.004851520980553238,
+            "SEP06": 0.003944817034713367,
+            "SEP53": 0.004560456173359399,
+            "SEP63": 0.0047083057835746005,
+            "SEP66": 0.011466441573968455,
+            "SEP68": 0.0021095182385504965,
+            "SEP69": 0.004482724912832439,
+            "SSED28": 0.004054497525661834,
+            "SSEP25": 0.003918432410759574,
+            "SVEP05": 0.004124165055955555
+          }
+        },
+        "metadata_maximin": {
+          "batches": [
+            {
+              "label": "medoid",
+              "mode": "deterministic",
+              "score": {
+                "max": 0.00415958926597886,
+                "mean": 0.00415958926597886,
+                "min": 0.00415958926597886,
+                "sd": 0.0
+              },
+              "seed": null,
+              "support_or_draw_count": 1,
+              "unique_subsets": 1,
+              "weight": 1.0
+            }
+          ],
+          "metrics": {
+            "distinct_exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "distinct_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "exact_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_matches": {
+              "max": 0,
+              "mean": 0.0,
+              "min": 0,
+              "sd": 0.0
+            },
+            "mean_nearest": {
+              "max": 0.00415958926597886,
+              "mean": 0.00415958926597886,
+              "min": 0.00415958926597886,
+              "sd": 0.0
+            },
+            "median_nearest": {
+              "max": 0.0042286490976364876,
+              "mean": 0.0042286490976364876,
+              "min": 0.0042286490976364876,
+              "sd": 0.0
+            },
+            "valid_comparison_coverage": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "sd": 0.0
+            },
+            "valid_targets": {
+              "max": 11,
+              "mean": 11.0,
+              "min": 11,
+              "sd": 0.0
+            },
+            "within_discovery_mean_nearest": {
+              "max": 0.0015157451490218892,
+              "mean": 0.0015157451490218892,
+              "min": 0.0015157451490218892,
+              "sd": 0.0
+            },
+            "worst_nearest": {
+              "max": 0.0062410707571997895,
+              "mean": 0.0062410707571997895,
+              "min": 0.0062410707571997895,
+              "sd": 0.0
+            }
+          },
+          "per_target_expected": {
+            "EID05": 0.0042286490976364876,
+            "EID27": 0.004737198285585382,
+            "SEP06": 0.0038681726752282223,
+            "SEP53": 0.004436423791262501,
+            "SEP63": 0.004511617414843221,
+            "SEP66": 0.0062410707571997895,
+            "SEP68": 0.0018046469659372885,
+            "SEP69": 0.00428603654410106,
+            "SSED28": 0.00388621172081455,
+            "SSEP25": 0.0037968675842429997,
+            "SVEP05": 0.003958587088915956
+          }
+        },
+        "random": {
+          "batches": [
+            {
+              "label": "all_discovery",
+              "mode": "monte_carlo",
+              "score": {
+                "max": 0.005071956635456679,
+                "mean": 0.004528129837757379,
+                "min": 0.004035055974613206,
+                "sd": 0.00023769863711969115
+              },
+              "seed": 1264401001875428534,
+              "support_or_draw_count": 999,
+              "unique_subsets": 998,
+              "weight": 1.0
+            }
+          ],
+          "metrics": {
+            "distinct_exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "distinct_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_eligible": {
+              "max": 6,
+              "mean": 6.0,
+              "min": 6,
+              "sd": 0.0
+            },
+            "exact_haplotype_coverage": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0,
+              "sd": 0.0
+            },
+            "exact_matches": {
+              "max": 0,
+              "mean": 0.0,
+              "min": 0,
+              "sd": 0.0
+            },
+            "mean_nearest": {
+              "max": 0.005071956635456679,
+              "mean": 0.004528129837757379,
+              "min": 0.004035055974613206,
+              "sd": 0.00023769863711969115
+            },
+            "median_nearest": {
+              "max": 0.004832741825870271,
+              "mean": 0.00432124339094059,
+              "min": 0.004153137506607264,
+              "sd": 0.00013642620888214719
+            },
+            "valid_comparison_coverage": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "sd": 0.0
+            },
+            "valid_targets": {
+              "max": 11,
+              "mean": 11.0,
+              "min": 11,
+              "sd": 0.0
+            },
+            "within_discovery_mean_nearest": {
+              "max": 0.002847463798227805,
+              "mean": 0.0018339542957539563,
+              "min": 0.0006154004456211587,
+              "sd": 0.0005607992930027414
+            },
+            "worst_nearest": {
+              "max": 0.01263252876156102,
+              "mean": 0.009829816281429185,
+              "min": 0.0062410707571997895,
+              "sd": 0.0025219444578326883
+            }
+          },
+          "per_target_expected": {
+            "EID05": 0.00432124339094059,
+            "EID27": 0.00472794021181118,
+            "SEP06": 0.003811176176950585,
+            "SEP53": 0.004446735629531328,
+            "SEP63": 0.0046057787993271865,
+            "SEP66": 0.009829816281429185,
+            "SEP68": 0.001957217010980452,
+            "SEP69": 0.004380348466369971,
+            "SSED28": 0.003941139958550187,
+            "SSEP25": 0.0037735884911964646,
+            "SVEP05": 0.0040144437982440415
+          }
+        }
+      }
+    },
+    "strict_overlap": 12635,
+    "target_blocks": {
+      "EID05": "Yukon",
+      "EID27": "New York",
+      "SEP06": "Illinois",
+      "SEP53": "Big Bone Lick",
+      "SEP63": "Yukon",
+      "SEP66": "Yukon",
+      "SEP68": "Alaska",
+      "SEP69": "Alaska",
+      "SSED28": "Big Bone Lick",
+      "SSEP25": "Big Bone Lick",
+      "SVEP05": "Illinois"
+    },
+    "target_count": 11,
+    "training_count": 38
+  },
+  "stage": "final"
+}

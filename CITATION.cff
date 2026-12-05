@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this research package, please cite it using the information below."
+title: "The Species Identity Paradox: Metadata-Driven Specimen Selection and Geographic Generalization in Ancient Mammoth Mitochondrial Genomics"
+type: software
+authors:
+  - given-names: "Shrey Kalpen"
+    family-names: "Soni"
+abstract: "Independent computational research code and reproducibility artifacts for a frozen mammoth mitochondrial holdout study."
+keywords:
+  - ancient DNA
+  - mitochondrial genomics
+  - specimen selection
+  - geographic holdout
